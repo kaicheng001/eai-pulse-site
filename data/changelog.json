@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2026-12-17 16:30",
+    "action": "standardize_en_bilingual",
+    "summary": "Standardized repository layout (LICENSE, docs/MAINTENANCE.md, 100% English docs), upgraded datasets to EN-default bilingual schema v2.1, and regenerated all 8 static PNG charts in English."
+  },
+  {
+    "date": "2026-12-17 15:50",
+    "action": "insight_observatory_v2",
+    "summary": "Rebuilt portal into a 6-chapter Insight-First Observatory with 100% share shifts, multi-year citation re-acceleration, 2026 cohort rockets, JEPA identity/premium labs, and RUA cleanup (5,025 papers)."
+  }
+]

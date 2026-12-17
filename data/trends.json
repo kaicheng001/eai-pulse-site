@@ -1,0 +1,3418 @@
+{
+  "schema_version": "2.1",
+  "snapshot_meta": {
+    "cutoff_date": "2026-12-17",
+    "dec_observed_days": 17,
+    "dec_total_days": 31
+  },
+  "executive_theses": [
+    {
+      "id": "thesis-share-shift",
+      "num": "01",
+      "kicker": {
+        "en": "REGIME SHIFT · SHARE COMPRESSION",
+        "zh": "结构转向 · 份额重构"
+      },
+      "stat": "87.9% → 45.1%",
+      "title": {
+        "en": "VLA still leads volume, but its incremental share halved in 12 months",
+        "zh": "VLA 仍占绝对总量，但统治份额一年内被腰斩"
+      },
+      "body": {
+        "en": "In 2025-Q4, VLAs captured 87.9% of new four-paradigm output. By 2026-Q4, WAM (20.0%) and RUA (20.7%) compressed VLA share to 45.1%.",
+        "zh": "2025-Q4 具身四范式新增论文中 VLA 垄断了 87.9%；但 2026-Q4 被 WAM（20.0%）与 RUA（20.7%）合力分流，VLA 占比回落至 45.1%。"
+      },
+      "caveat": {
+        "en": "Caveat: Absolute VLA quarterly output remains #1 (1,021 papers in Q4), yet marginal growth shifted to world models & agents.",
+        "zh": "口径说明：总量仍居第一（2026 Q4 单季 1,021 篇），但增量增速重心已切向世界模型与代理系统。"
+      },
+      "jump_to": "#inflection",
+      "topic": "WAM"
+    },
+    {
+      "id": "thesis-citation-reaccel",
+      "num": "02",
+      "kicker": {
+        "en": "MOMENTUM · RE-ACCELERATION",
+        "zh": "引用动能 · 二次加速"
+      },
+      "stat": "I-JEPA 4.3×",
+      "title": {
+        "en": "Foundations are not decaying: I-JEPA surged to 147 cites/mo in Year 4",
+        "zh": "核心论文未老化：发布第四年引用流速反跳至 147/月"
+      },
+      "body": {
+        "en": "I-JEPA (2023) annual run-rate jumped from 34.2/mo (2025) to 146.9/mo (2026). V-JEPA 2 runs at 135.5/mo, while PI scaled from 2 to 926 monthly unique citers.",
+        "zh": "I-JEPA（2023）的年折算月均被引从 2025 年 34.2/月 跃升至 2026 年 146.9/月；V-JEPA 2 在 2026 跑出 135.5/月；PI 月度独立施引从 2 篇飙至 926 篇。"
+      },
+      "caveat": {
+        "en": "Caveat: Naive lifetime cites/month hides late-blooming surges and zero-cite newly released breakthroughs like π₁.",
+        "zh": "传统『累计被引/总月数』会低估 2026 年才迎来爆发拐点的老论文与年末新论文（如 π₁ 刚发 0 引）。"
+      },
+      "jump_to": "#momentum",
+      "topic": "JEPA"
+    },
+    {
+      "id": "thesis-jepa-identity",
+      "num": "03",
+      "kicker": {
+        "en": "IDENTITY FLIP · EMBODIED PIVOT",
+        "zh": "身份反转 · 主流归属"
+      },
+      "stat": "+33.4 pp",
+      "title": {
+        "en": "JEPA pivoted from Image SSL baseline into a physical robotics engine",
+        "zh": "JEPA 已从视觉自监督基线蜕变为具身物理世界引擎"
+      },
+      "body": {
+        "en": "Across JEPA abstracts, Robotics (+33.4pp) and World Models (+29.8pp) displaced ImageNet probing (-21.5pp). RL in Robotics (17.9%) is now I-JEPA's #1 citing field.",
+        "zh": "在 JEPA 全谱系中，『Robotics & Action』与『World Model』占比暴涨 +33.4pp 与 +29.8pp，而『ImageNet 线性探测』(-21.5pp) 退场；I-JEPA 第一大施引学科已变为机器人 RL (17.9%)。"
+      },
+      "caveat": {
+        "en": "Caveat: 86.1% of jepa.wiki incoming citations originate outside Meta/NYU—not a closed internal loop.",
+        "zh": "jepa.wiki 引文图中 86.1% 施引入边来自 Meta/NYU 体系外，并非封闭『内部自引』。"
+      },
+      "jump_to": "#jepa-deep",
+      "topic": "JEPA"
+    },
+    {
+      "id": "thesis-wam-premium",
+      "num": "04",
+      "kicker": {
+        "en": "SPILLOVER · COHORT LIFT",
+        "zh": "技术溢出 · 溢价实证"
+      },
+      "stat": "36.4% · +79.3%",
+      "title": {
+        "en": "Over 1/3 of WAMs cite JEPA, posting +79.3% mean & +96.8% FWCI lift",
+        "zh": "超 1/3 的 WAM 论文对话 JEPA，且均引与 FWCI 显著领先"
+      },
+      "body": {
+        "en": "36.4% of WAM papers (34.2% external) and 11.8% of H2 VLAs cite JEPA. Within 2026 WAMs, JEPA-citing works average +79.3% cites and +96.8% FWCI.",
+        "zh": "2026 年已有 36.4% 的 WAM 论文（外部 34.2%）与 11.8% 下半年 VLA 引用 JEPA。同届 WAM 对照中，引用 JEPA 组篇均高 +79.3%、FWCI 高 +96.8%。"
+      },
+      "caveat": {
+        "en": "Honest Note: Identical 2.0 medians show heavy-tail & frontier-team selection (VLA 2025 median did rise 45 vs 31).",
+        "zh": "科学审慎：两对照组中位被引同为 2.0，高均值反映头部基础模型团队选型聚集与引用长尾，非简单因果。"
+      },
+      "jump_to": "#jepa-deep",
+      "topic": "WAM"
+    },
+    {
+      "id": "thesis-asymmetry",
+      "num": "05",
+      "kicker": {
+        "en": "GEOGRAPHY · CREATORS vs SCALE",
+        "zh": "区域结构 · 源头 vs 落地"
+      },
+      "stat": "393 vs 100",
+      "title": {
+        "en": "US/EU lead theory creation & cites/paper; CN+HK+SG lead embodied scale",
+        "zh": "美欧主导原创理论与单篇效率，中港新构成工程落地主阵地"
+      },
+      "body": {
+        "en": "US ranks #1 in original JEPA authorship (255 vs CN 187), yet CN+HK+SG (393) far out-cite US (100) in embodied adoption. NVIDIA/Stanford lead RUA cites/paper 8–10x.",
+        "zh": "JEPA 原始作者美国第一（255 篇 vs 中国 187 篇），但在具身引用 JEPA 上中港新（393 篇）大幅反超美（100 篇）；RUA 中 NVIDIA/Stanford 单篇被引达清华/上交 8–10×。"
+      },
+      "caveat": {
+        "en": "Note: OpenAlex institutional affiliation backfills lag on recent industry preprints (e.g., DreamZero, Cosmos 3).",
+        "zh": "注：NVIDIA 等工业界 2026 下半年预印本在 OpenAlex 的机构字段存在延迟回填。"
+      },
+      "jump_to": "#asymmetry",
+      "topic": "all"
+    },
+    {
+      "id": "thesis-rua-gap",
+      "num": "06",
+      "kicker": {
+        "en": "WHITESPACE · 2027 HYBRID",
+        "zh": "蓝海断层 · 2027 融合"
+      },
+      "stat": "85.6% @ 0.2Hz",
+      "title": {
+        "en": "Slow Agents crush VLAs on accuracy, yet 99.1% lack fast physics rollouts",
+        "zh": "Agent 慢思考准确率碾压 VLA，却缺 99.1% 尚未接入的世界预演"
+      },
+      "body": {
+        "en": "AMP1 (85.6%) and Astra (74.8%) beat VLAs (49.2%) on RoboLab-120 at ~0.2Hz. Out of 660 RUA papers, only HandoffSelect embeds a fast JEPA physics critic.",
+        "zh": "AMP1（85.6%）与 Astra（74.8%）靠通用推理在 RoboLab-120 大幅领先 VLA（49.2%），但受限于多秒延迟；660 篇 RUA 中仅 HandoffSelect 引入 JEPA 预演。"
+      },
+      "caveat": {
+        "en": "2027 Synthesis: RUA planner (S2) + 48x faster JEPA rollout critic (S1.5) + 50Hz Flow VLA (S1).",
+        "zh": "S2（RUA）+ S1.5（JEPA 48× 潜空间预演 Critic）+ S1（50Hz Flow VLA）分层架构是 2027 核心突破口。"
+      },
+      "jump_to": "#asymmetry",
+      "topic": "RUA"
+    }
+  ],
+  "paradigm_meta": {
+    "all": {
+      "label": {
+        "en": "All Paradigms",
+        "zh": "全部全景"
+      },
+      "count": 5025,
+      "yoy_2026": "+465%",
+      "total_cites": 145031,
+      "headline": {
+        "en": "VLA share halved in one year as World Action Models and Coding Agents take incremental momentum",
+        "zh": "VLA 统治份额一年腰斩，世界模型与编码代理正接管增量重心"
+      },
+      "subtitle": {
+        "en": "Synthesizing 5,025 cleaned deduplicated papers and live monthly citations: exposing share shifts, citation re-acceleration, and whitespace—never raw paper dumps.",
+        "zh": "基于 5,025 篇清洗去重文献与实时月度引用动态：拒绝简单堆砌论文清单，直接揭示份额迁移、二次加速与跨界断层。"
+      },
+      "kpis": [
+        {
+          "lbl": {
+            "en": "VLA Share Compression",
+            "zh": "VLA 新增占比变化"
+          },
+          "val": "87.9% → 45.1%",
+          "note": {
+            "en": "25Q4 -> 26Q4 incremental drop",
+            "zh": "25Q4 → 26Q4 份额净降"
+          },
+          "accent": true
+        },
+        {
+          "lbl": {
+            "en": "I-JEPA 2026 Re-Accel",
+            "zh": "I-JEPA 2026 引用加速"
+          },
+          "val": "4.3× (146.9/mo)",
+          "note": {
+            "en": "vs 34.2/mo in 2025",
+            "zh": "对比 2025 34.2/月 反弹"
+          },
+          "accent": false
+        },
+        {
+          "lbl": {
+            "en": "JEPA in WAM Penetration",
+            "zh": "WAM 中 JEPA 渗透率"
+          },
+          "val": "36.4%",
+          "note": {
+            "en": "2026 cohort FWCI +96.8%",
+            "zh": "2026 同届 FWCI +96.8%"
+          },
+          "accent": true
+        },
+        {
+          "lbl": {
+            "en": "RUA × JEPA Whitespace",
+            "zh": "RUA × JEPA 未探空白"
+          },
+          "val": "99.1% Gap",
+          "note": {
+            "en": "Only 1 of 660 RUA uses JEPA",
+            "zh": "660 篇中仅 1 篇显式融合"
+          },
+          "accent": false
+        }
+      ]
+    },
+    "VLA": {
+      "label": {
+        "en": "VLA",
+        "zh": "VLA"
+      },
+      "count": 3145,
+      "yoy_2026": "+364.3%",
+      "total_cites": 94561,
+      "headline": {
+        "en": "VLAs move past bolted-on VLMs toward latent world foresight and action-native pretraining",
+        "zh": "VLA 告别『外挂 VLM』：份额见顶回落，加速融合潜世界模型与原生动作"
+      },
+      "subtitle": {
+        "en": "OpenVLA and π₀ anchor citations, yet 11.8% of H2 2026 VLAs cite JEPA while π₁ debuts 4-modality action-native MoT.",
+        "zh": "OpenVLA 与 π₀ 仍是引用基石，但下半年 11.8% 的 VLA 论文已开始直接引用 JEPA，且 π₁ 走向四模态动作原生联合预训练。"
+      },
+      "kpis": [
+        {
+          "lbl": {
+            "en": "JEPA Adoption in VLA",
+            "zh": "VLA 内部 JEPA 渗透"
+          },
+          "val": "0.7% → 11.8%",
+          "note": {
+            "en": "18x climb from 25H1 -> 26H2",
+            "zh": "25H1 → 26H2 单调爬坡 18×"
+          },
+          "accent": true
+        },
+        {
+          "lbl": {
+            "en": "OpenVLA 2026 Pace",
+            "zh": "OpenVLA 2026 月均引"
+          },
+          "val": "404 /mo",
+          "note": {
+            "en": "4,667 cites in 2026 alone",
+            "zh": "2026 单年贡献 4,667 引"
+          },
+          "accent": false
+        },
+        {
+          "lbl": {
+            "en": "PI Physical Horizon",
+            "zh": "PI 物理自主视界"
+          },
+          "val": "8s → 413s",
+          "note": {
+            "en": "51.6x jump from π₀.₅ to π₁",
+            "zh": "π₀.₅ 到 π₁ 实现 51.6× 跨越"
+          },
+          "accent": true
+        },
+        {
+          "lbl": {
+            "en": "Median Cites (Maturity)",
+            "zh": "中位被引 (成熟度)"
+          },
+          "val": "4.0",
+          "note": {
+            "en": "Deepest tail across 4 paradigms",
+            "zh": "四大范式中长尾最深厚"
+          },
+          "accent": false
+        }
+      ]
+    },
+    "WAM": {
+      "label": {
+        "en": "WAM",
+        "zh": "WAM"
+      },
+      "count": 747,
+      "yoy_2026": "+14,600%",
+      "total_cites": 11656,
+      "headline": {
+        "en": "World Action Models surge 147x YoY as pixel diffusion and JEPA latent planners converge",
+        "zh": "WAM 一年暴增 147 倍：像素视频与 JEPA 潜空间双路线分庭抗礼"
+      },
+      "subtitle": {
+        "en": "World-model robot papers grew 10x at ICLR 2027. DreamZero and Cosmos 3 push video synthesis; LeWorldModel speeds planning 48x.",
+        "zh": "ICLR 2027 机器人投稿中含世界模型/视频预测者增长达 10×。DreamZero 与 Cosmos 3 验证像素上限，LeWorldModel 带来 48× 规划加速。"
+      },
+      "kpis": [
+        {
+          "lbl": {
+            "en": "2026 Output Surge",
+            "zh": "2026 年 YoY 产出增幅"
+          },
+          "val": "+14,600%",
+          "note": {
+            "en": "5 papers (2025) -> 740+ (2026)",
+            "zh": "2025 仅 5 篇 → 2026 破 740 篇"
+          },
+          "accent": true
+        },
+        {
+          "lbl": {
+            "en": "Citing JEPA Directly",
+            "zh": "直接引用 JEPA 占比"
+          },
+          "val": "36.4%",
+          "note": {
+            "en": "34.2% excluding JEPA authors",
+            "zh": "外部非 JEPA 作者占 34.2%"
+          },
+          "accent": false
+        },
+        {
+          "lbl": {
+            "en": "JEPA Cohort FWCI",
+            "zh": "引用 JEPA 组 FWCI"
+          },
+          "val": "50.6 (+96.8%)",
+          "note": {
+            "en": "Mean 16.0 vs 8.9 (med 2.0)",
+            "zh": "均值 16.0 vs 8.9 (中位同 2.0)"
+          },
+          "accent": true
+        },
+        {
+          "lbl": {
+            "en": "Latent Planning Speedup",
+            "zh": "潜空间规划提速比"
+          },
+          "val": "48×",
+          "note": {
+            "en": "LeWorldModel 15M pixel-to-latent",
+            "zh": "LeWorldModel 15M 端到端"
+          },
+          "accent": false
+        }
+      ]
+    },
+    "JEPA": {
+      "label": {
+        "en": "JEPA",
+        "zh": "JEPA"
+      },
+      "count": 835,
+      "yoy_2026": "+863.5%",
+      "total_cites": 13748,
+      "headline": {
+        "en": "JEPA flips identity: Robotics RL is now the #1 global citing field as foundations re-accelerate",
+        "zh": "JEPA 身份彻底翻转：机器人 RL 已成第一施引学科，老基石二次加速"
+      },
+      "subtitle": {
+        "en": "From visual SSL to physical AI backbone: 86.1% external graph citations, with V-JEPA 2 sustaining 135.5 cites/mo in 2026.",
+        "zh": "从图像掩码自监督跨界成为物理 AI 引擎：86.1% 核心图引用来自体系外，V-JEPA 2 在 2026 年跑出 135.5/月高流速。"
+      },
+      "kpis": [
+        {
+          "lbl": {
+            "en": "I-JEPA Robotics Share",
+            "zh": "I-JEPA 机器人学科占比"
+          },
+          "val": "17.9% (#1)",
+          "note": {
+            "en": "425 of 2,369 global cites",
+            "zh": "425 / 2,369 全球全学科引"
+          },
+          "accent": true
+        },
+        {
+          "lbl": {
+            "en": "External Community Cites",
+            "zh": "体系外团队施引比例"
+          },
+          "val": "86.1%",
+          "note": {
+            "en": "Adoption outside Meta / NYU",
+            "zh": "Meta/NYU 以外主流采纳"
+          },
+          "accent": false
+        },
+        {
+          "lbl": {
+            "en": "Abstract Topic Shift",
+            "zh": "研究主题重心迁移"
+          },
+          "val": "+33.4 / -21.5pp",
+          "note": {
+            "en": "Robotics surge vs ImageNet drop",
+            "zh": "具身规划飙升 vs ImageNet 退潮"
+          },
+          "accent": true
+        },
+        {
+          "lbl": {
+            "en": "Citation Gini (h=36)",
+            "zh": "引文分布基尼系数"
+          },
+          "val": "0.903",
+          "note": {
+            "en": "Top 10 capture 60.1% of cites",
+            "zh": "Top10 占 60.1% · 强枢纽结构"
+          },
+          "accent": false
+        }
+      ]
+    },
+    "RUA": {
+      "label": {
+        "en": "RUA",
+        "zh": "RUA"
+      },
+      "count": 694,
+      "yoy_2026": "+3,625%",
+      "total_cites": 36368,
+      "headline": {
+        "en": "Post-scrubbing RUA: high-IQ slow coding agents await local real-time speed and physics critics",
+        "zh": "剔除传统 VLA 噪音后看 RUA：高智商慢思考亟需『本地实时化 + 物理预演』"
+      },
+      "subtitle": {
+        "en": "Scrubbed OpenVLA/GR00T N1/LIBERO false tags. After Isola's Sept manifesto, output hit 166/mo—but 99.1% still lack JEPA foresight.",
+        "zh": "已清洗原榜单混入的非编码代理条目。Isola 9 月宣言引爆单月 166 篇浪潮，但与 JEPA 交集仅 1 篇。"
+      },
+      "kpis": [
+        {
+          "lbl": {
+            "en": "Post-Manifesto Surge",
+            "zh": "9 月宣言后月产出暴涨"
+          },
+          "val": "15 → 166 /mo",
+          "note": {
+            "en": "Over 70% published in 2026 Q4",
+            "zh": "Q4 产出占比超全库七成"
+          },
+          "accent": true
+        },
+        {
+          "lbl": {
+            "en": "RoboLab Zero-Shot",
+            "zh": "RoboLab 零样本胜率"
+          },
+          "val": "AMP1 85.6%",
+          "note": {
+            "en": "+36.4pp over leading VLAs",
+            "zh": "领先 VLA (49.2%) +36.4pp"
+          },
+          "accent": false
+        },
+        {
+          "lbl": {
+            "en": "Strict RUA Concentration",
+            "zh": "Strict 头部集中度"
+          },
+          "val": "97.3%",
+          "note": {
+            "en": "Early nascent wave top-10 share",
+            "zh": "处于典型新范式萌芽早期"
+          },
+          "accent": true
+        },
+        {
+          "lbl": {
+            "en": "US vs APAC Cites/Paper",
+            "zh": "美欧 vs 亚洲产出单引"
+          },
+          "val": "125–174 vs 16–23",
+          "note": {
+            "en": "US labs lead canonical designs",
+            "zh": "NVIDIA/Stanford 偏原创定义"
+          },
+          "accent": false
+        }
+      ]
+    },
+    "PI": {
+      "label": {
+        "en": "Physical Intelligence π",
+        "zh": "Physical Intelligence π"
+      },
+      "count": 13,
+      "yoy_2026": "51.6× Horizon",
+      "total_cites": 11357,
+      "headline": {
+        "en": "PI's real moat is compounding ecosystem gravity: 2 -> 926 monthly unique citing papers",
+        "zh": "PI 的真正壁垒不在单篇高引，而在 26 个月『2 → 926 篇/月』的独立施引复利"
+      },
+      "subtitle": {
+        "en": "China scholars contribute 46.2% of PI's 6,120 unique citers; Top 6 papers compounded to 3,462 citations in Q4 2026 alone.",
+        "zh": "6,120 篇独立施引文献中有 46.2% 来自中国学界；Top 6 论文在 2026 Q4 单季贡献 3,462 引，直至 π₁ 走向闭源 API 博弈。"
+      },
+      "kpis": [
+        {
+          "lbl": {
+            "en": "Monthly Citers Peak",
+            "zh": "月度新增独立施引峰值"
+          },
+          "val": "926 /mo (26-09)",
+          "note": {
+            "en": "Dec 17d=528 (~963 full mo)",
+            "zh": "26-12 前17天 528 (折算~963)"
+          },
+          "accent": true
+        },
+        {
+          "lbl": {
+            "en": "26Q4 Top-6 Compounding",
+            "zh": "26Q4 Top-6 单季被引"
+          },
+          "val": "3,462",
+          "note": {
+            "en": "π₀+π₀.₅+FAST+RTC+π*₀.₆+Hi",
+            "zh": "栈内 6 篇协同发力"
+          },
+          "accent": false
+        },
+        {
+          "lbl": {
+            "en": "50% Progress Horizon",
+            "zh": "物理任务 50% 视界"
+          },
+          "val": "8s → 39s → 413s",
+          "note": {
+            "en": "51.6x stretch in 20 months",
+            "zh": "20 个月扩展 51.6 倍"
+          },
+          "accent": true
+        },
+        {
+          "lbl": {
+            "en": "China Unique Citer Share",
+            "zh": "中国学者独立施引占比"
+          },
+          "val": "46.2%",
+          "note": {
+            "en": "1.86 co-citations/paper in stack",
+            "zh": "栈内论文共引密度 1.86 篇/文"
+          },
+          "accent": false
+        }
+      ]
+    }
+  },
+  "quarters": [
+    "2024-Q1",
+    "2024-Q2",
+    "2024-Q3",
+    "2024-Q4",
+    "2025-Q1",
+    "2025-Q2",
+    "2025-Q3",
+    "2025-Q4",
+    "2026-Q1",
+    "2026-Q2",
+    "2026-Q3",
+    "2026-Q4"
+  ],
+  "quarterly_series": {
+    "VLA": {
+      "2024-Q1": 2,
+      "2024-Q2": 11,
+      "2024-Q3": 12,
+      "2024-Q4": 30,
+      "2025-Q1": 48,
+      "2025-Q2": 105,
+      "2025-Q3": 139,
+      "2025-Q4": 254,
+      "2026-Q1": 354,
+      "2026-Q2": 538,
+      "2026-Q3": 625,
+      "2026-Q4": 1021
+    },
+    "WAM": {
+      "2024-Q1": 0,
+      "2024-Q2": 0,
+      "2024-Q3": 0,
+      "2024-Q4": 1,
+      "2025-Q1": 2,
+      "2025-Q2": 1,
+      "2025-Q3": 0,
+      "2025-Q4": 3,
+      "2026-Q1": 15,
+      "2026-Q2": 79,
+      "2026-Q3": 193,
+      "2026-Q4": 453
+    },
+    "JEPA": {
+      "2024-Q1": 5,
+      "2024-Q2": 9,
+      "2024-Q3": 9,
+      "2024-Q4": 15,
+      "2025-Q1": 10,
+      "2025-Q2": 17,
+      "2025-Q3": 18,
+      "2025-Q4": 29,
+      "2026-Q1": 68,
+      "2026-Q2": 115,
+      "2026-Q3": 212,
+      "2026-Q4": 319
+    },
+    "RUA": {
+      "2024-Q1": 5,
+      "2024-Q2": 1,
+      "2024-Q3": 2,
+      "2024-Q4": 7,
+      "2025-Q1": 4,
+      "2025-Q2": 7,
+      "2025-Q3": 4,
+      "2025-Q4": 3,
+      "2026-Q1": 27,
+      "2026-Q2": 31,
+      "2026-Q3": 110,
+      "2026-Q4": 469
+    },
+    "PI": {
+      "2024-Q1": 0,
+      "2024-Q2": 0,
+      "2024-Q3": 0,
+      "2024-Q4": 1,
+      "2025-Q1": 2,
+      "2025-Q2": 3,
+      "2025-Q3": 0,
+      "2025-Q4": 3,
+      "2026-Q1": 1,
+      "2026-Q2": 2,
+      "2026-Q3": 0,
+      "2026-Q4": 1
+    }
+  },
+  "paradigm_share_quarterly": [
+    {
+      "quarter": "2024-Q1",
+      "total": 12,
+      "counts": {
+        "VLA": 2,
+        "WAM": 0,
+        "JEPA": 5,
+        "RUA": 5
+      },
+      "shares": {
+        "VLA": 16.7,
+        "WAM": 0.0,
+        "JEPA": 41.7,
+        "RUA": 41.7
+      },
+      "qoq_delta": {
+        "VLA": 2,
+        "WAM": 0,
+        "JEPA": 5,
+        "RUA": 5
+      }
+    },
+    {
+      "quarter": "2024-Q2",
+      "total": 21,
+      "counts": {
+        "VLA": 11,
+        "WAM": 0,
+        "JEPA": 9,
+        "RUA": 1
+      },
+      "shares": {
+        "VLA": 52.4,
+        "WAM": 0.0,
+        "JEPA": 42.9,
+        "RUA": 4.8
+      },
+      "qoq_delta": {
+        "VLA": 9,
+        "WAM": 0,
+        "JEPA": 4,
+        "RUA": -4
+      }
+    },
+    {
+      "quarter": "2024-Q3",
+      "total": 23,
+      "counts": {
+        "VLA": 12,
+        "WAM": 0,
+        "JEPA": 9,
+        "RUA": 2
+      },
+      "shares": {
+        "VLA": 52.2,
+        "WAM": 0.0,
+        "JEPA": 39.1,
+        "RUA": 8.7
+      },
+      "qoq_delta": {
+        "VLA": 1,
+        "WAM": 0,
+        "JEPA": 0,
+        "RUA": 1
+      }
+    },
+    {
+      "quarter": "2024-Q4",
+      "total": 53,
+      "counts": {
+        "VLA": 30,
+        "WAM": 1,
+        "JEPA": 15,
+        "RUA": 7
+      },
+      "shares": {
+        "VLA": 56.6,
+        "WAM": 1.9,
+        "JEPA": 28.3,
+        "RUA": 13.2
+      },
+      "qoq_delta": {
+        "VLA": 18,
+        "WAM": 1,
+        "JEPA": 6,
+        "RUA": 5
+      }
+    },
+    {
+      "quarter": "2025-Q1",
+      "total": 64,
+      "counts": {
+        "VLA": 48,
+        "WAM": 2,
+        "JEPA": 10,
+        "RUA": 4
+      },
+      "shares": {
+        "VLA": 75.0,
+        "WAM": 3.1,
+        "JEPA": 15.6,
+        "RUA": 6.2
+      },
+      "qoq_delta": {
+        "VLA": 18,
+        "WAM": 1,
+        "JEPA": -5,
+        "RUA": -3
+      }
+    },
+    {
+      "quarter": "2025-Q2",
+      "total": 130,
+      "counts": {
+        "VLA": 105,
+        "WAM": 1,
+        "JEPA": 17,
+        "RUA": 7
+      },
+      "shares": {
+        "VLA": 80.8,
+        "WAM": 0.8,
+        "JEPA": 13.1,
+        "RUA": 5.4
+      },
+      "qoq_delta": {
+        "VLA": 57,
+        "WAM": -1,
+        "JEPA": 7,
+        "RUA": 3
+      }
+    },
+    {
+      "quarter": "2025-Q3",
+      "total": 161,
+      "counts": {
+        "VLA": 139,
+        "WAM": 0,
+        "JEPA": 18,
+        "RUA": 4
+      },
+      "shares": {
+        "VLA": 86.3,
+        "WAM": 0.0,
+        "JEPA": 11.2,
+        "RUA": 2.5
+      },
+      "qoq_delta": {
+        "VLA": 34,
+        "WAM": -1,
+        "JEPA": 1,
+        "RUA": -3
+      }
+    },
+    {
+      "quarter": "2025-Q4",
+      "total": 289,
+      "counts": {
+        "VLA": 254,
+        "WAM": 3,
+        "JEPA": 29,
+        "RUA": 3
+      },
+      "shares": {
+        "VLA": 87.9,
+        "WAM": 1.0,
+        "JEPA": 10.0,
+        "RUA": 1.0
+      },
+      "qoq_delta": {
+        "VLA": 115,
+        "WAM": 3,
+        "JEPA": 11,
+        "RUA": -1
+      }
+    },
+    {
+      "quarter": "2026-Q1",
+      "total": 464,
+      "counts": {
+        "VLA": 354,
+        "WAM": 15,
+        "JEPA": 68,
+        "RUA": 27
+      },
+      "shares": {
+        "VLA": 76.3,
+        "WAM": 3.2,
+        "JEPA": 14.7,
+        "RUA": 5.8
+      },
+      "qoq_delta": {
+        "VLA": 100,
+        "WAM": 12,
+        "JEPA": 39,
+        "RUA": 24
+      }
+    },
+    {
+      "quarter": "2026-Q2",
+      "total": 763,
+      "counts": {
+        "VLA": 538,
+        "WAM": 79,
+        "JEPA": 115,
+        "RUA": 31
+      },
+      "shares": {
+        "VLA": 70.5,
+        "WAM": 10.4,
+        "JEPA": 15.1,
+        "RUA": 4.1
+      },
+      "qoq_delta": {
+        "VLA": 184,
+        "WAM": 64,
+        "JEPA": 47,
+        "RUA": 4
+      }
+    },
+    {
+      "quarter": "2026-Q3",
+      "total": 1140,
+      "counts": {
+        "VLA": 625,
+        "WAM": 193,
+        "JEPA": 212,
+        "RUA": 110
+      },
+      "shares": {
+        "VLA": 54.8,
+        "WAM": 16.9,
+        "JEPA": 18.6,
+        "RUA": 9.6
+      },
+      "qoq_delta": {
+        "VLA": 87,
+        "WAM": 114,
+        "JEPA": 97,
+        "RUA": 79
+      }
+    },
+    {
+      "quarter": "2026-Q4",
+      "total": 2262,
+      "counts": {
+        "VLA": 1021,
+        "WAM": 453,
+        "JEPA": 319,
+        "RUA": 469
+      },
+      "shares": {
+        "VLA": 45.1,
+        "WAM": 20.0,
+        "JEPA": 14.1,
+        "RUA": 20.7
+      },
+      "qoq_delta": {
+        "VLA": 396,
+        "WAM": 260,
+        "JEPA": 107,
+        "RUA": 359
+      }
+    }
+  ],
+  "months_25_26": [
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+  ],
+  "monthly_25_26": {
+    "VLA": {
+      "2025-01": 10,
+      "2025-02": 18,
+      "2025-03": 20,
+      "2025-04": 7,
+      "2025-05": 48,
+      "2025-06": 50,
+      "2025-07": 26,
+      "2025-08": 41,
+      "2025-09": 72,
+      "2025-10": 89,
+      "2025-11": 81,
+      "2025-12": 84,
+      "2026-01": 62,
+      "2026-02": 126,
+      "2026-03": 166,
+      "2026-04": 107,
+      "2026-05": 187,
+      "2026-06": 244,
+      "2026-07": 147,
+      "2026-08": 171,
+      "2026-09": 307,
+      "2026-10": 334,
+      "2026-11": 362,
+      "2026-12": 325
+    },
+    "WAM": {
+      "2025-01": 1,
+      "2025-02": 0,
+      "2025-03": 1,
+      "2025-04": 0,
+      "2025-05": 0,
+      "2025-06": 1,
+      "2025-07": 0,
+      "2025-08": 0,
+      "2025-09": 0,
+      "2025-10": 0,
+      "2025-11": 0,
+      "2025-12": 3,
+      "2026-01": 0,
+      "2026-02": 5,
+      "2026-03": 10,
+      "2026-04": 9,
+      "2026-05": 21,
+      "2026-06": 49,
+      "2026-07": 38,
+      "2026-08": 57,
+      "2026-09": 98,
+      "2026-10": 133,
+      "2026-11": 160,
+      "2026-12": 160
+    },
+    "JEPA": {
+      "2025-01": 3,
+      "2025-02": 6,
+      "2025-03": 1,
+      "2025-04": 6,
+      "2025-05": 4,
+      "2025-06": 7,
+      "2025-07": 9,
+      "2025-08": 2,
+      "2025-09": 7,
+      "2025-10": 9,
+      "2025-11": 11,
+      "2025-12": 9,
+      "2026-01": 18,
+      "2026-02": 25,
+      "2026-03": 25,
+      "2026-04": 19,
+      "2026-05": 42,
+      "2026-06": 54,
+      "2026-07": 55,
+      "2026-08": 63,
+      "2026-09": 94,
+      "2026-10": 109,
+      "2026-11": 130,
+      "2026-12": 80
+    },
+    "RUA": {
+      "2025-01": 0,
+      "2025-02": 3,
+      "2025-03": 1,
+      "2025-04": 0,
+      "2025-05": 3,
+      "2025-06": 4,
+      "2025-07": 1,
+      "2025-08": 1,
+      "2025-09": 2,
+      "2025-10": 1,
+      "2025-11": 1,
+      "2025-12": 1,
+      "2026-01": 13,
+      "2026-02": 6,
+      "2026-03": 8,
+      "2026-04": 7,
+      "2026-05": 8,
+      "2026-06": 16,
+      "2026-07": 21,
+      "2026-08": 12,
+      "2026-09": 77,
+      "2026-10": 159,
+      "2026-11": 167,
+      "2026-12": 143
+    },
+    "PI": {
+      "2025-01": 1,
+      "2025-02": 1,
+      "2025-03": 0,
+      "2025-04": 1,
+      "2025-05": 1,
+      "2025-06": 1,
+      "2025-07": 0,
+      "2025-08": 0,
+      "2025-09": 0,
+      "2025-10": 0,
+      "2025-11": 1,
+      "2025-12": 2,
+      "2026-01": 0,
+      "2026-02": 0,
+      "2026-03": 1,
+      "2026-04": 2,
+      "2026-05": 0,
+      "2026-06": 0,
+      "2026-07": 0,
+      "2026-08": 0,
+      "2026-09": 0,
+      "2026-10": 0,
+      "2026-11": 0,
+      "2026-12": 1
+    }
+  },
+  "monthly_25_26_dec_projected": {
+    "VLA": 593,
+    "WAM": 292,
+    "JEPA": 146,
+    "RUA": 261
+  },
+  "citation_trajectories": [
+    {
+      "id": "2406.09246",
+      "label": "OpenVLA",
+      "paradigm": "VLA",
+      "pub_year": 2024,
+      "total": 5863,
+      "y2023": 2,
+      "y2024": 56,
+      "y2025": 1138,
+      "y2026": 4667,
+      "m2025": 94.8,
+      "m2026": 404.1,
+      "accel_x": 4.26
+    },
+    {
+      "id": "2410.24164",
+      "label": "π₀",
+      "paradigm": "PI",
+      "pub_year": 2024,
+      "total": 4583,
+      "y2023": 1,
+      "y2024": 4,
+      "y2025": 664,
+      "y2026": 3912,
+      "m2025": 55.3,
+      "m2026": 338.7,
+      "accel_x": 6.12
+    },
+    {
+      "id": "2504.16054",
+      "label": "π₀.₅",
+      "paradigm": "PI",
+      "pub_year": 2025,
+      "total": 2968,
+      "y2023": 1,
+      "y2024": 1,
+      "y2025": 247,
+      "y2026": 2719,
+      "m2025": 20.6,
+      "m2026": 235.4,
+      "accel_x": 11.43
+    },
+    {
+      "id": "2307.15818",
+      "label": "RT-2",
+      "paradigm": "VLA",
+      "pub_year": 2023,
+      "total": 4403,
+      "y2023": 55,
+      "y2024": 508,
+      "y2025": 1180,
+      "y2026": 2655,
+      "m2025": 98.3,
+      "m2026": 229.9,
+      "accel_x": 2.34
+    },
+    {
+      "id": "2503.14734",
+      "label": "GR00T N1",
+      "paradigm": "VLA",
+      "pub_year": 2025,
+      "total": 2386,
+      "y2023": 1,
+      "y2024": 0,
+      "y2025": 271,
+      "y2026": 2113,
+      "m2025": 22.6,
+      "m2026": 182.9,
+      "accel_x": 8.09
+    },
+    {
+      "id": "2303.04137",
+      "label": "Diffusion Policy",
+      "paradigm": "VLA",
+      "pub_year": 2023,
+      "total": 3098,
+      "y2023": 62,
+      "y2024": 307,
+      "y2025": 794,
+      "y2026": 1934,
+      "m2025": 66.2,
+      "m2026": 167.4,
+      "accel_x": 2.53
+    },
+    {
+      "id": "2301.08243",
+      "label": "I-JEPA",
+      "paradigm": "JEPA",
+      "pub_year": 2023,
+      "total": 2369,
+      "y2023": 37,
+      "y2024": 215,
+      "y2025": 410,
+      "y2026": 1697,
+      "m2025": 34.2,
+      "m2026": 146.9,
+      "accel_x": 4.3
+    },
+    {
+      "id": "2506.09985",
+      "label": "V-JEPA 2",
+      "paradigm": "JEPA",
+      "pub_year": 2025,
+      "total": 1695,
+      "y2023": 0,
+      "y2024": 2,
+      "y2025": 126,
+      "y2026": 1565,
+      "m2025": 10.5,
+      "m2026": 135.5,
+      "accel_x": 12.9
+    },
+    {
+      "id": "2602.15922",
+      "label": "DreamZero",
+      "paradigm": "WAM",
+      "pub_year": 2026,
+      "total": 1081,
+      "y2023": 0,
+      "y2024": 0,
+      "y2025": 4,
+      "y2026": 1076,
+      "m2025": 0.3,
+      "m2026": 93.2,
+      "accel_x": null
+    },
+    {
+      "id": "2501.03575",
+      "label": "NVIDIA Cosmos",
+      "paradigm": "WAM",
+      "pub_year": 2025,
+      "total": 1318,
+      "y2023": 0,
+      "y2024": 6,
+      "y2025": 303,
+      "y2026": 1008,
+      "m2025": 25.2,
+      "m2026": 87.3,
+      "accel_x": 3.46
+    },
+    {
+      "id": "2404.08471",
+      "label": "V-JEPA",
+      "paradigm": "JEPA",
+      "pub_year": 2024,
+      "total": 1058,
+      "y2023": 1,
+      "y2024": 44,
+      "y2025": 142,
+      "y2026": 869,
+      "m2025": 11.8,
+      "m2026": 75.2,
+      "accel_x": 6.37
+    },
+    {
+      "id": "2411.04983",
+      "label": "DINO-WM",
+      "paradigm": "WAM",
+      "pub_year": 2025,
+      "total": 772,
+      "y2023": 0,
+      "y2024": 2,
+      "y2025": 80,
+      "y2026": 689,
+      "m2025": 6.7,
+      "m2026": 59.7,
+      "accel_x": 8.91
+    },
+    {
+      "id": "2603.19312",
+      "label": "LeWorldModel",
+      "paradigm": "JEPA",
+      "pub_year": 2026,
+      "total": 554,
+      "y2023": 0,
+      "y2024": 0,
+      "y2025": 1,
+      "y2026": 551,
+      "m2025": 0.1,
+      "m2026": 47.7,
+      "accel_x": null
+    }
+  ],
+  "cohort_2026_rockets": [
+    {
+      "id": "2602.15922",
+      "t": "DreamZero: World Action Models are Zero-shot Policies",
+      "d": "2026-02-17",
+      "p": [
+        "VLA",
+        "WAM"
+      ],
+      "c": 1081,
+      "vel": 108.6,
+      "o": "NVIDIA",
+      "j": true,
+      "s": 0
+    },
+    {
+      "id": "2603.16666",
+      "t": "Fast-WAM: Do World Action Models Need Test-time Future Imagination?",
+      "d": "2026-03-23",
+      "p": [
+        "VLA",
+        "WAM"
+      ],
+      "c": 797,
+      "vel": 88.2,
+      "o": "Tsinghua",
+      "j": false,
+      "s": 0
+    },
+    {
+      "id": "2606.02800",
+      "t": "Cosmos 3: Omnimodal World Models for Physical AI",
+      "d": "2026-06-03",
+      "p": [
+        "WAM"
+      ],
+      "c": 462,
+      "vel": 71.4,
+      "o": "NVIDIA",
+      "j": true,
+      "s": 0
+    },
+    {
+      "id": "2601.16163",
+      "t": "Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning",
+      "d": "2026-01-22",
+      "p": [
+        "VLA"
+      ],
+      "c": 694,
+      "vel": 64.2,
+      "o": "NVIDIA, Stanford",
+      "j": false,
+      "s": 0
+    },
+    {
+      "id": "2603.19312",
+      "t": "LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels",
+      "d": "2026-03-13",
+      "p": [
+        "JEPA",
+        "WAM"
+      ],
+      "c": 554,
+      "vel": 60.4,
+      "o": "NYU, Mila",
+      "j": true,
+      "s": 0
+    },
+    {
+      "id": "2607.04434",
+      "t": "RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Embodied Evaluation",
+      "d": "2026-07-05",
+      "p": [
+        "RUA",
+        "VLA"
+      ],
+      "c": 274,
+      "vel": 50.5,
+      "o": "HKU, UC Berkeley",
+      "j": false,
+      "s": 0
+    },
+    {
+      "id": "2609.07398",
+      "t": "OpenWAM: An Open, Modular Exploration Towards Systematic World - Action Model Pretraining",
+      "d": "2026-09-07",
+      "p": [
+        "WAM"
+      ],
+      "c": 163,
+      "vel": 49.1,
+      "o": "NUS, PKU",
+      "j": true,
+      "s": 0
+    },
+    {
+      "id": "2607.00272",
+      "t": "ASPIRE: Agentic /Skills Discovery for Robotics",
+      "d": "2026-06-30",
+      "p": [
+        "RUA"
+      ],
+      "c": 254,
+      "vel": 45.5,
+      "o": "University of Michigan, University of Illinois Urbana-Champaign",
+      "j": false,
+      "s": 1144
+    },
+    {
+      "id": "2609.24170",
+      "t": "An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond",
+      "d": "2026-09-21",
+      "p": [
+        "RUA"
+      ],
+      "c": 130,
+      "vel": 45.5,
+      "o": "HKU, Tsinghua",
+      "j": false,
+      "s": 0
+    },
+    {
+      "id": "2607.08448",
+      "t": "Harness VLA: Steering Frozen VLAs into Reliable Manipulation",
+      "d": "2026-07-09",
+      "p": [
+        "VLA",
+        "RUA"
+      ],
+      "c": 211,
+      "vel": 39.9,
+      "o": "Tsinghua, Striding AI",
+      "j": false,
+      "s": 1946
+    },
+    {
+      "id": "2603.14482",
+      "t": "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning",
+      "d": "2026-03-15",
+      "p": [
+        "JEPA",
+        "WAM"
+      ],
+      "c": 314,
+      "vel": 34.5,
+      "o": "Meta FAIR, Zaragoza",
+      "j": true,
+      "s": 0
+    },
+    {
+      "id": "2603.22435",
+      "t": "CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation",
+      "d": "2026-03-23",
+      "p": [
+        "VLA",
+        "RUA"
+      ],
+      "c": 305,
+      "vel": 34.5,
+      "o": "NVIDIA, UC Berkeley",
+      "j": false,
+      "s": 980
+    },
+    {
+      "id": "2604.05014",
+      "t": "StarVLA: A Lego-like Codebase for Vision - Language - Action Model Developing",
+      "d": "2026-04-06",
+      "p": [
+        "VLA"
+      ],
+      "c": 288,
+      "vel": 34.4,
+      "o": "HKUST, HKUST(GZ)",
+      "j": true,
+      "s": 0
+    },
+    {
+      "id": "2604.15483",
+      "t": "π₀.₇: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities",
+      "d": "2026-04-16",
+      "p": [
+        "VLA",
+        "PI"
+      ],
+      "c": 244,
+      "vel": 30.3,
+      "o": "Physical Intelligence",
+      "j": false,
+      "s": 0
+    }
+  ],
+  "citation_lag_example": {
+    "id": "pi-2026-pi1",
+    "title": "π₁ (Action-Native 8B MoT)",
+    "date": "2026-12-16",
+    "c": 0,
+    "horizon": "413s (51.6×)",
+    "note": {
+      "en": "Published 1 day before cutoff (0 cites indexed), yet shifts horizon 51.6x",
+      "zh": "发布仅 1 天尚无索引引用，但代表动作原生范式拐点"
+    }
+  },
+  "concentration_metrics": [
+    {
+      "id": "RUA_strict",
+      "label": {
+        "en": "Strict RUA (2026 Q4 Wave)",
+        "zh": "Strict RUA (2026 Q4 萌芽)"
+      },
+      "n": 43,
+      "mean": 5.19,
+      "median": 0.0,
+      "h": 7,
+      "g": 14,
+      "top10_share": 97.3,
+      "stage": {
+        "en": "Nascent Spike",
+        "zh": "爆发萌芽期"
+      },
+      "note": {
+        "en": "Nearly all cites cluster on pioneers (OpenRUA, AMP1, PEAR)",
+        "zh": "几乎所有引用集中在 OpenRUA / AMP1 / PEAR 等少数先行者"
+      }
+    },
+    {
+      "id": "JEPA_all",
+      "label": {
+        "en": "JEPA Ecosystem (Dual Hub)",
+        "zh": "JEPA 全生态 (双核驱动)"
+      },
+      "n": 819,
+      "mean": 14.95,
+      "median": 1.0,
+      "h": 36,
+      "g": 103,
+      "top10_share": 59.6,
+      "stage": {
+        "en": "Hub Diffusion",
+        "zh": "枢纽扩散期"
+      },
+      "note": {
+        "en": "Gini 0.903 driven by I-JEPA & V-JEPA 2 twin gravity wells",
+        "zh": "基尼系数 0.903，I-JEPA 与 V-JEPA 2 构成高中心度双塔"
+      },
+      "gini": 0.903
+    },
+    {
+      "id": "WAM",
+      "label": {
+        "en": "WAM World Action Models",
+        "zh": "WAM 世界动作模型"
+      },
+      "n": 723,
+      "mean": 12.25,
+      "median": 2.0,
+      "h": 40,
+      "g": 81,
+      "top10_share": 42.2,
+      "stage": {
+        "en": "Hyper-Scaling",
+        "zh": "快速扩容期"
+      },
+      "note": {
+        "en": "99% published in 2026; DreamZero, Cosmos 3 & V-JEPA 2 lead",
+        "zh": "99% 产自 2026 年，DreamZero / Cosmos 3 / V-JEPA 2 领跑"
+      }
+    },
+    {
+      "id": "VLA",
+      "label": {
+        "en": "VLA Vision-Language-Action",
+        "zh": "VLA 视觉-语言-动作"
+      },
+      "n": 3109,
+      "mean": 30.25,
+      "median": 4.0,
+      "h": 127,
+      "g": 266,
+      "top10_share": 27.5,
+      "stage": {
+        "en": "Broad Maturity",
+        "zh": "成熟普及期"
+      },
+      "note": {
+        "en": "Deep mid-tier tail with highest 4.0 median cites across paradigms",
+        "zh": "腰部与长尾研究充分展开，中位被引 4.0 为四大范式最高"
+      }
+    }
+  ],
+  "jepa_annual_top8": {
+    "I-JEPA (CVPR'23)": {
+      "2022": 1,
+      "2023": 37,
+      "2024": 215,
+      "2025": 410,
+      "2026": 1697
+    },
+    "V-JEPA 2 & 2-AC (arXiv'25)": {
+      "2022": 0,
+      "2023": 0,
+      "2024": 2,
+      "2025": 126,
+      "2026": 1565
+    },
+    "V-JEPA (arXiv'24)": {
+      "2022": 0,
+      "2023": 1,
+      "2024": 44,
+      "2025": 142,
+      "2026": 869
+    },
+    "LeWorldModel (arXiv'26)": {
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 1,
+      "2026": 551
+    },
+    "LeJEPA (arXiv'25)": {
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 5,
+      "2026": 535
+    },
+    "V-JEPA 2.1 (ECCV'26)": {
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 2,
+      "2026": 312
+    },
+    "VLA-JEPA (ECCV'26)": {
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 1,
+      "2026": 236
+    },
+    "PLDM / Offline JEPA (arXiv'25)": {
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 13,
+      "2026": 185
+    }
+  },
+  "top_orgs": {
+    "all": [
+      [
+        "Tsinghua",
+        337
+      ],
+      [
+        "PKU",
+        222
+      ],
+      [
+        "SJTU",
+        178
+      ],
+      [
+        "CAS",
+        147
+      ],
+      [
+        "ZJU",
+        144
+      ],
+      [
+        "University of California",
+        138
+      ],
+      [
+        "CUHK",
+        122
+      ],
+      [
+        "Fudan",
+        113
+      ],
+      [
+        "NTU",
+        112
+      ],
+      [
+        "HKUST(GZ)",
+        111
+      ]
+    ],
+    "VLA": [
+      [
+        "Tsinghua",
+        236
+      ],
+      [
+        "PKU",
+        149
+      ],
+      [
+        "SJTU",
+        125
+      ],
+      [
+        "ZJU",
+        107
+      ],
+      [
+        "CAS",
+        99
+      ],
+      [
+        "University of California",
+        84
+      ],
+      [
+        "CUHK",
+        82
+      ],
+      [
+        "HKUST(GZ)",
+        68
+      ],
+      [
+        "NTU",
+        68
+      ],
+      [
+        "Fudan",
+        66
+      ]
+    ],
+    "WAM": [
+      [
+        "Tsinghua",
+        75
+      ],
+      [
+        "PKU",
+        53
+      ],
+      [
+        "SJTU",
+        41
+      ],
+      [
+        "Fudan",
+        35
+      ],
+      [
+        "CAS",
+        34
+      ],
+      [
+        "HKUST(GZ)",
+        28
+      ],
+      [
+        "Institute of Automation",
+        27
+      ],
+      [
+        "HKUST",
+        25
+      ],
+      [
+        "CUHK",
+        24
+      ],
+      [
+        "HKU",
+        23
+      ]
+    ],
+    "JEPA": [
+      [
+        "NYU",
+        34
+      ],
+      [
+        "University of California",
+        20
+      ],
+      [
+        "Tsinghua",
+        19
+      ],
+      [
+        "PKU",
+        15
+      ],
+      [
+        "ZJU",
+        15
+      ],
+      [
+        "SJTU",
+        13
+      ],
+      [
+        "CAS",
+        12
+      ],
+      [
+        "NTU",
+        12
+      ],
+      [
+        "HKUST(GZ)",
+        11
+      ],
+      [
+        "Brown University",
+        10
+      ]
+    ],
+    "RUA": [
+      [
+        "Tsinghua",
+        43
+      ],
+      [
+        "University of California",
+        29
+      ],
+      [
+        "PKU",
+        28
+      ],
+      [
+        "SJTU",
+        26
+      ],
+      [
+        "NVIDIA",
+        25
+      ],
+      [
+        "CUHK",
+        24
+      ],
+      [
+        "NTU",
+        24
+      ],
+      [
+        "NUS",
+        22
+      ],
+      [
+        "Stanford",
+        21
+      ],
+      [
+        "ZJU",
+        20
+      ]
+    ],
+    "PI": [
+      [
+        "Physical Intelligence",
+        13
+      ]
+    ]
+  },
+  "top_countries": {
+    "all": [
+      [
+        "CN",
+        1813
+      ],
+      [
+        "US",
+        907
+      ],
+      [
+        "KR",
+        189
+      ],
+      [
+        "HK",
+        172
+      ],
+      [
+        "SG",
+        158
+      ],
+      [
+        "DE",
+        117
+      ],
+      [
+        "GB",
+        87
+      ],
+      [
+        "CA",
+        73
+      ]
+    ],
+    "VLA": [
+      [
+        "CN",
+        1302
+      ],
+      [
+        "US",
+        548
+      ],
+      [
+        "KR",
+        143
+      ],
+      [
+        "HK",
+        116
+      ],
+      [
+        "SG",
+        86
+      ],
+      [
+        "DE",
+        69
+      ],
+      [
+        "JP",
+        54
+      ],
+      [
+        "GB",
+        45
+      ]
+    ],
+    "WAM": [
+      [
+        "CN",
+        363
+      ],
+      [
+        "US",
+        108
+      ],
+      [
+        "HK",
+        36
+      ],
+      [
+        "SG",
+        31
+      ],
+      [
+        "KR",
+        16
+      ],
+      [
+        "AU",
+        9
+      ],
+      [
+        "JP",
+        6
+      ],
+      [
+        "CA",
+        5
+      ]
+    ],
+    "JEPA": [
+      [
+        "US",
+        191
+      ],
+      [
+        "CN",
+        151
+      ],
+      [
+        "DE",
+        43
+      ],
+      [
+        "CA",
+        32
+      ],
+      [
+        "GB",
+        31
+      ],
+      [
+        "KR",
+        28
+      ],
+      [
+        "FR",
+        26
+      ],
+      [
+        "SG",
+        20
+      ]
+    ],
+    "RUA": [
+      [
+        "CN",
+        170
+      ],
+      [
+        "US",
+        125
+      ],
+      [
+        "SG",
+        34
+      ],
+      [
+        "HK",
+        21
+      ],
+      [
+        "KR",
+        14
+      ],
+      [
+        "AU",
+        7
+      ],
+      [
+        "DE",
+        7
+      ],
+      [
+        "GB",
+        7
+      ]
+    ],
+    "PI": [
+      [
+        "US",
+        13
+      ]
+    ]
+  },
+  "jepa_penetration_half_year": {
+    "half_years": [
+      "2024-H1",
+      "2024-H2",
+      "2025-H1",
+      "2025-H2",
+      "2026-H1",
+      "2026-H2"
+    ],
+    "tracks": {
+      "WAM": {
+        "label": {
+          "en": "WAM (World Action Models)",
+          "zh": "WAM 世界动作模型"
+        },
+        "overall_pct": 36.38,
+        "ext_pct": 34.24,
+        "series": [
+          {
+            "hy": "2024-H1",
+            "pct": 0.0,
+            "ext_pct": 0.0,
+            "n": 0,
+            "citing": 0
+          },
+          {
+            "hy": "2024-H2",
+            "pct": 0.0,
+            "ext_pct": 0.0,
+            "n": 1,
+            "citing": 0
+          },
+          {
+            "hy": "2025-H1",
+            "pct": 0.0,
+            "ext_pct": 0.0,
+            "n": 2,
+            "citing": 0
+          },
+          {
+            "hy": "2025-H2",
+            "pct": 0.0,
+            "ext_pct": 0.0,
+            "n": 3,
+            "citing": 0
+          },
+          {
+            "hy": "2026-H1",
+            "pct": 34.07,
+            "ext_pct": 34.44,
+            "n": 91,
+            "citing": 31
+          },
+          {
+            "hy": "2026-H2",
+            "pct": 37.06,
+            "ext_pct": 34.55,
+            "n": 626,
+            "citing": 232
+          }
+        ]
+      },
+      "VLA": {
+        "label": {
+          "en": "VLA (Vision-Language-Action)",
+          "zh": "VLA 视觉-语言-动作"
+        },
+        "overall_pct": 9.2,
+        "ext_pct": 8.47,
+        "series": [
+          {
+            "hy": "2024-H1",
+            "pct": 7.69,
+            "ext_pct": 7.69,
+            "n": 13,
+            "citing": 1
+          },
+          {
+            "hy": "2024-H2",
+            "pct": 0.0,
+            "ext_pct": 0.0,
+            "n": 42,
+            "citing": 0
+          },
+          {
+            "hy": "2025-H1",
+            "pct": 0.65,
+            "ext_pct": 0.65,
+            "n": 153,
+            "citing": 1
+          },
+          {
+            "hy": "2025-H2",
+            "pct": 5.09,
+            "ext_pct": 5.1,
+            "n": 393,
+            "citing": 20
+          },
+          {
+            "hy": "2026-H1",
+            "pct": 8.31,
+            "ext_pct": 7.9,
+            "n": 891,
+            "citing": 74
+          },
+          {
+            "hy": "2026-H2",
+            "pct": 11.79,
+            "ext_pct": 10.64,
+            "n": 1611,
+            "citing": 190
+          }
+        ]
+      },
+      "RUA_broad": {
+        "label": {
+          "en": "RUA (Broad Agentic)",
+          "zh": "RUA Broad 广义代理"
+        },
+        "overall_pct": 4.5,
+        "ext_pct": 4.5,
+        "series": [
+          {
+            "hy": "2024-H1",
+            "pct": 0.0,
+            "ext_pct": 0.0,
+            "n": 6,
+            "citing": 0
+          },
+          {
+            "hy": "2024-H2",
+            "pct": 0.0,
+            "ext_pct": 0.0,
+            "n": 8,
+            "citing": 0
+          },
+          {
+            "hy": "2025-H1",
+            "pct": 0.0,
+            "ext_pct": 0.0,
+            "n": 7,
+            "citing": 0
+          },
+          {
+            "hy": "2025-H2",
+            "pct": 0.0,
+            "ext_pct": 0.0,
+            "n": 5,
+            "citing": 0
+          },
+          {
+            "hy": "2026-H1",
+            "pct": 0.0,
+            "ext_pct": 0.0,
+            "n": 44,
+            "citing": 0
+          },
+          {
+            "hy": "2026-H2",
+            "pct": 5.57,
+            "ext_pct": 5.57,
+            "n": 395,
+            "citing": 22
+          }
+        ]
+      },
+      "RUA_strict": {
+        "label": {
+          "en": "RUA (Strict Coding)",
+          "zh": "RUA Strict 严格代理"
+        },
+        "overall_pct": 2.33,
+        "ext_pct": 2.33,
+        "series": [
+          {
+            "hy": "2024-H1",
+            "pct": 0.0,
+            "ext_pct": 0.0,
+            "n": 0,
+            "citing": 0
+          },
+          {
+            "hy": "2024-H2",
+            "pct": 0.0,
+            "ext_pct": 0.0,
+            "n": 0,
+            "citing": 0
+          },
+          {
+            "hy": "2025-H1",
+            "pct": 0.0,
+            "ext_pct": 0.0,
+            "n": 0,
+            "citing": 0
+          },
+          {
+            "hy": "2025-H2",
+            "pct": 0.0,
+            "ext_pct": 0.0,
+            "n": 0,
+            "citing": 0
+          },
+          {
+            "hy": "2026-H1",
+            "pct": 0.0,
+            "ext_pct": 0.0,
+            "n": 0,
+            "citing": 0
+          },
+          {
+            "hy": "2026-H2",
+            "pct": 2.33,
+            "ext_pct": 2.33,
+            "n": 43,
+            "citing": 1
+          }
+        ]
+      }
+    }
+  },
+  "jepa_impact_premium": [
+    {
+      "cohort": {
+        "en": "WAM · 2026 Cohort",
+        "zh": "WAM · 2026 同届"
+      },
+      "n_jepa": 263,
+      "n_ctrl": 454,
+      "mean_jepa": 16.03,
+      "mean_ctrl": 8.94,
+      "mean_lift_pct": 79.3,
+      "median_jepa": 2.0,
+      "median_ctrl": 2.0,
+      "fwci_jepa": 50.56,
+      "fwci_ctrl": 25.69,
+      "fwci_lift_pct": 96.8,
+      "caveat": {
+        "en": "Identical 2.0 median: lift driven by frontier world-model teams (FWCI +96.8%)",
+        "zh": "中位数同为 2.0：溢价主要由头部世界基础模型拉升 (FWCI +96.8%)"
+      }
+    },
+    {
+      "cohort": {
+        "en": "VLA · 2026 Cohort",
+        "zh": "VLA · 2026 同届"
+      },
+      "n_jepa": 264,
+      "n_ctrl": 2238,
+      "mean_jepa": 15.54,
+      "mean_ctrl": 8.47,
+      "mean_lift_pct": 83.5,
+      "median_jepa": 2.0,
+      "median_ctrl": 2.0,
+      "fwci_jepa": 24.43,
+      "fwci_ctrl": 17.43,
+      "fwci_lift_pct": 40.2,
+      "caveat": {
+        "en": "Frontier VLAs adding latent foresight pull ahead in mean cites (FWCI +40.2%)",
+        "zh": "头部引入潜世界预训练者拉高均值与 FWCI (+40.2%)"
+      }
+    },
+    {
+      "cohort": {
+        "en": "VLA · 2025 Cohort",
+        "zh": "VLA · 2025 同届"
+      },
+      "n_jepa": 21,
+      "n_ctrl": 525,
+      "mean_jepa": 95.52,
+      "mean_ctrl": 84.64,
+      "mean_lift_pct": 12.9,
+      "median_jepa": 45.0,
+      "median_ctrl": 31.0,
+      "fwci_jepa": 63.63,
+      "fwci_ctrl": 56.61,
+      "fwci_lift_pct": 12.4,
+      "caveat": {
+        "en": "Median citation shift 45.0 vs 31.0 (1.45x)—not purely fat-tail",
+        "zh": "中位被引达 45.0 vs 31.0 (1.45×)，呈现整体分布右移"
+      }
+    }
+  ],
+  "jepa_keyword_shift": [
+    {
+      "topic": "Robotics & Action / 具身规划",
+      "early_count": 3,
+      "early_pct": 6.7,
+      "late_count": 297,
+      "late_pct": 40.1,
+      "delta_pp": 33.4,
+      "topic_bi": {
+        "en": "Robotics & Action",
+        "zh": "具身规划"
+      }
+    },
+    {
+      "topic": "World Model / 世界模型",
+      "early_count": 5,
+      "early_pct": 11.1,
+      "late_count": 303,
+      "late_pct": 40.9,
+      "delta_pp": 29.8,
+      "topic_bi": {
+        "en": "World Model",
+        "zh": "世界模型"
+      }
+    },
+    {
+      "topic": "Gaussian / SIGReg / Collapse Theory",
+      "early_count": 6,
+      "early_pct": 13.3,
+      "late_count": 158,
+      "late_pct": 21.3,
+      "delta_pp": 8.0,
+      "topic_bi": {
+        "en": "Gaussian / SIGReg / Collapse Theory",
+        "zh": "高斯 / SIGReg 防坍缩理论"
+      }
+    },
+    {
+      "topic": "Vision-Language / 视觉语言",
+      "early_count": 5,
+      "early_pct": 11.1,
+      "late_count": 109,
+      "late_pct": 14.7,
+      "delta_pp": 3.6,
+      "topic_bi": {
+        "en": "Vision-Language",
+        "zh": "视觉语言"
+      }
+    },
+    {
+      "topic": "Brain / Medical / Bio / 脑科学与医疗",
+      "early_count": 4,
+      "early_pct": 8.9,
+      "late_count": 90,
+      "late_pct": 12.1,
+      "delta_pp": 3.3,
+      "topic_bi": {
+        "en": "Brain / Medical / Bio",
+        "zh": "脑科学与医疗"
+      }
+    },
+    {
+      "topic": "Hierarchical / Multi-Scale / 分层规划",
+      "early_count": 4,
+      "early_pct": 8.9,
+      "late_count": 89,
+      "late_pct": 12.0,
+      "delta_pp": 3.1,
+      "topic_bi": {
+        "en": "Hierarchical / Multi-Scale",
+        "zh": "分层规划"
+      }
+    },
+    {
+      "topic": "Time Series & Graphs / 时序与图",
+      "early_count": 5,
+      "early_pct": 11.1,
+      "late_count": 104,
+      "late_pct": 14.0,
+      "delta_pp": 2.9,
+      "topic_bi": {
+        "en": "Time Series & Graphs",
+        "zh": "时序与图"
+      }
+    },
+    {
+      "topic": "3D & Point Cloud / 三维空间",
+      "early_count": 9,
+      "early_pct": 20.0,
+      "late_count": 146,
+      "late_pct": 19.7,
+      "delta_pp": -0.3,
+      "topic_bi": {
+        "en": "3D & Point Cloud",
+        "zh": "三维空间"
+      }
+    },
+    {
+      "topic": "Video & Spatio-Temporal / 视频时空",
+      "early_count": 13,
+      "early_pct": 28.9,
+      "late_count": 187,
+      "late_pct": 25.2,
+      "delta_pp": -3.7,
+      "topic_bi": {
+        "en": "Video & Spatio-Temporal",
+        "zh": "视频时空"
+      }
+    },
+    {
+      "topic": "Audio & Speech / 音频语音",
+      "early_count": 5,
+      "early_pct": 11.1,
+      "late_count": 35,
+      "late_pct": 4.7,
+      "delta_pp": -6.4,
+      "topic_bi": {
+        "en": "Audio & Speech",
+        "zh": "音频语音"
+      }
+    },
+    {
+      "topic": "Masked Patch Prediction / 掩码块预测",
+      "early_count": 21,
+      "early_pct": 46.7,
+      "late_count": 201,
+      "late_pct": 27.1,
+      "delta_pp": -19.5,
+      "topic_bi": {
+        "en": "Masked Patch Prediction",
+        "zh": "掩码块预测"
+      }
+    },
+    {
+      "topic": "ImageNet / Linear Probe / 图像分类基线",
+      "early_count": 18,
+      "early_pct": 40.0,
+      "late_count": 137,
+      "late_pct": 18.5,
+      "delta_pp": -21.5,
+      "topic_bi": {
+        "en": "ImageNet / Linear Probe",
+        "zh": "图像分类基线"
+      }
+    }
+  ],
+  "jepa_subdomains_half_year": {
+    "2023-H1": {
+      "Embodied AI / Robotics / VLA / WAM": 0,
+      "Autonomous Driving": 1,
+      "Video & General World Models": 0,
+      "Multimodal / VLM / LLM": 0,
+      "3D / Point Cloud / Graph": 0,
+      "Audio / Medical / Science": 0,
+      "Core Theory & Image SSL": 1
+    },
+    "2023-H2": {
+      "Embodied AI / Robotics / VLA / WAM": 1,
+      "Autonomous Driving": 0,
+      "Video & General World Models": 0,
+      "Multimodal / VLM / LLM": 0,
+      "3D / Point Cloud / Graph": 1,
+      "Audio / Medical / Science": 2,
+      "Core Theory & Image SSL": 1
+    },
+    "2024-H1": {
+      "Embodied AI / Robotics / VLA / WAM": 1,
+      "Autonomous Driving": 0,
+      "Video & General World Models": 3,
+      "Multimodal / VLM / LLM": 0,
+      "3D / Point Cloud / Graph": 1,
+      "Audio / Medical / Science": 4,
+      "Core Theory & Image SSL": 5
+    },
+    "2024-H2": {
+      "Embodied AI / Robotics / VLA / WAM": 1,
+      "Autonomous Driving": 0,
+      "Video & General World Models": 3,
+      "Multimodal / VLM / LLM": 3,
+      "3D / Point Cloud / Graph": 2,
+      "Audio / Medical / Science": 5,
+      "Core Theory & Image SSL": 10
+    },
+    "2025-H1": {
+      "Embodied AI / Robotics / VLA / WAM": 5,
+      "Autonomous Driving": 0,
+      "Video & General World Models": 3,
+      "Multimodal / VLM / LLM": 3,
+      "3D / Point Cloud / Graph": 3,
+      "Audio / Medical / Science": 4,
+      "Core Theory & Image SSL": 9
+    },
+    "2025-H2": {
+      "Embodied AI / Robotics / VLA / WAM": 10,
+      "Autonomous Driving": 0,
+      "Video & General World Models": 8,
+      "Multimodal / VLM / LLM": 9,
+      "3D / Point Cloud / Graph": 2,
+      "Audio / Medical / Science": 9,
+      "Core Theory & Image SSL": 9
+    },
+    "2026-H1": {
+      "Embodied AI / Robotics / VLA / WAM": 32,
+      "Autonomous Driving": 5,
+      "Video & General World Models": 38,
+      "Multimodal / VLM / LLM": 18,
+      "3D / Point Cloud / Graph": 13,
+      "Audio / Medical / Science": 37,
+      "Core Theory & Image SSL": 40
+    },
+    "2026-H2": {
+      "Embodied AI / Robotics / VLA / WAM": 179,
+      "Autonomous Driving": 7,
+      "Video & General World Models": 120,
+      "Multimodal / VLM / LLM": 30,
+      "3D / Point Cloud / Graph": 37,
+      "Audio / Medical / Science": 92,
+      "Core Theory & Image SSL": 65
+    }
+  },
+  "jepa_core_matrix": [
+    {
+      "label": "V-JEPA 2 & 2-AC (arXiv'25)",
+      "vla": 150,
+      "wam": 128,
+      "rua": 13,
+      "embodied": 254,
+      "jepa_self": 387,
+      "ext_ratio": 0.66,
+      "role": {
+        "en": "#1 cross-paradigm hub (254 embodied citations)",
+        "zh": "跨范式第一枢纽 (254 篇具身引用)"
+      }
+    },
+    {
+      "label": "VLA-JEPA (ECCV'26)",
+      "vla": 100,
+      "wam": 85,
+      "rua": 3,
+      "embodied": 159,
+      "jepa_self": 32,
+      "ext_ratio": 4.97,
+      "role": {
+        "en": "5.0x outward embodied pull (159 vs 32 self)",
+        "zh": "外向具身比 5.0× (159 具身 vs 32 自引)"
+      }
+    },
+    {
+      "label": "I-JEPA (CVPR'23)",
+      "vla": 50,
+      "wam": 32,
+      "rua": 3,
+      "embodied": 71,
+      "jepa_self": 567,
+      "ext_ratio": 0.13,
+      "role": {
+        "en": "Foundational origin · #1 global domain is Robotics RL",
+        "zh": "理论源头 · 机器人 RL 为全球第一施引学科"
+      }
+    },
+    {
+      "label": "V-JEPA (arXiv'24)",
+      "vla": 39,
+      "wam": 31,
+      "rua": 2,
+      "embodied": 61,
+      "jepa_self": 354,
+      "ext_ratio": 0.17,
+      "role": {
+        "en": "Video feature-prediction backbone (61 embodied)",
+        "zh": "视频特征预测底座 (61 篇具身引用)"
+      }
+    },
+    {
+      "label": "V-JEPA 2.1 (ECCV'26)",
+      "vla": 29,
+      "wam": 38,
+      "rua": 2,
+      "embodied": 61,
+      "jepa_self": 113,
+      "ext_ratio": 0.54,
+      "role": {
+        "en": "Dense prediction +20% grasping (WAM > VLA)",
+        "zh": "稠密预测抓取 +20% (WAM>VLA)"
+      }
+    },
+    {
+      "label": "LeWorldModel (arXiv'26)",
+      "vla": 27,
+      "wam": 39,
+      "rua": 0,
+      "embodied": 58,
+      "jepa_self": 196,
+      "ext_ratio": 0.3,
+      "role": {
+        "en": "15M px-to-latent · 48x faster MPC planning",
+        "zh": "15M 像素端到端 · 48× 规划提速 (WAM 主选)"
+      }
+    },
+    {
+      "label": "LeJEPA (arXiv'25)",
+      "vla": 12,
+      "wam": 9,
+      "rua": 1,
+      "embodied": 19,
+      "jepa_self": 215,
+      "ext_ratio": 0.09,
+      "role": {
+        "en": "SIGReg provable anti-collapse theory backbone",
+        "zh": "SIGReg 理论防坍缩基石 (JEPA 内聚)"
+      }
+    },
+    {
+      "label": "VL-JEPA (arXiv'25)",
+      "vla": 7,
+      "wam": 3,
+      "rua": 0,
+      "embodied": 9,
+      "jepa_self": 52,
+      "ext_ratio": 0.17,
+      "role": {
+        "en": "Latent multimodal bridge (52 self / 9 embodied)",
+        "zh": "嵌入态多模态桥梁 (52 自引 / 9 具身)"
+      }
+    }
+  ],
+  "org_quadrant_rua": [
+    {
+      "org": "Tsinghua",
+      "papers": 60,
+      "cites": 1213,
+      "cpp": 20.2,
+      "region": "CN/APAC"
+    },
+    {
+      "org": "SJTU",
+      "papers": 40,
+      "cites": 651,
+      "cpp": 16.3,
+      "region": "CN/APAC"
+    },
+    {
+      "org": "NUS",
+      "papers": 36,
+      "cites": 841,
+      "cpp": 23.4,
+      "region": "CN/APAC"
+    },
+    {
+      "org": "PKU",
+      "papers": 36,
+      "cites": 655,
+      "cpp": 18.2,
+      "region": "CN/APAC"
+    },
+    {
+      "org": "CMU",
+      "papers": 36,
+      "cites": 4493,
+      "cpp": 124.8,
+      "region": "US"
+    },
+    {
+      "org": "ZJU",
+      "papers": 34,
+      "cites": 446,
+      "cpp": 13.1,
+      "region": "CN/APAC"
+    },
+    {
+      "org": "NVIDIA",
+      "papers": 33,
+      "cites": 5726,
+      "cpp": 173.5,
+      "region": "US"
+    },
+    {
+      "org": "NTU",
+      "papers": 31,
+      "cites": 664,
+      "cpp": 21.4,
+      "region": "CN/APAC"
+    },
+    {
+      "org": "UC Berkeley",
+      "papers": 31,
+      "cites": 1829,
+      "cpp": 59.0,
+      "region": "US"
+    },
+    {
+      "org": "Stanford",
+      "papers": 29,
+      "cites": 4032,
+      "cpp": 139.0,
+      "region": "US"
+    },
+    {
+      "org": "Fudan",
+      "papers": 23,
+      "cites": 532,
+      "cpp": 23.1,
+      "region": "CN/APAC"
+    },
+    {
+      "org": "MIT",
+      "papers": 19,
+      "cites": 1290,
+      "cpp": 67.9,
+      "region": "US"
+    },
+    {
+      "org": "Nanjing University",
+      "papers": 13,
+      "cites": 168,
+      "cpp": 12.9,
+      "region": "CN/APAC"
+    },
+    {
+      "org": "CUHK",
+      "papers": 13,
+      "cites": 369,
+      "cpp": 28.4,
+      "region": "CN/APAC"
+    },
+    {
+      "org": "HKUST",
+      "papers": 13,
+      "cites": 273,
+      "cpp": 21.0,
+      "region": "CN/APAC"
+    }
+  ],
+  "org_quadrant_jepa": [
+    {
+      "org": "Tsinghua",
+      "country": "CN",
+      "papers": 80,
+      "cites": 1802,
+      "cpp": 22.5,
+      "vla": 46,
+      "wam": 42
+    },
+    {
+      "org": "SJTU",
+      "country": "CN",
+      "papers": 54,
+      "cites": 730,
+      "cpp": 13.5,
+      "vla": 25,
+      "wam": 33
+    },
+    {
+      "org": "HKUST",
+      "country": "CN",
+      "papers": 46,
+      "cites": 962,
+      "cpp": 20.9,
+      "vla": 21,
+      "wam": 27
+    },
+    {
+      "org": "PKU",
+      "country": "CN",
+      "papers": 39,
+      "cites": 913,
+      "cpp": 23.4,
+      "vla": 19,
+      "wam": 23
+    },
+    {
+      "org": "Fudan",
+      "country": "CN",
+      "papers": 32,
+      "cites": 502,
+      "cpp": 15.7,
+      "vla": 14,
+      "wam": 25
+    },
+    {
+      "org": "ZJU",
+      "country": "CN",
+      "papers": 28,
+      "cites": 477,
+      "cpp": 17.0,
+      "vla": 17,
+      "wam": 13
+    },
+    {
+      "org": "Institute of Automation, CAS",
+      "country": "CN",
+      "papers": 27,
+      "cites": 384,
+      "cpp": 14.2,
+      "vla": 12,
+      "wam": 19
+    },
+    {
+      "org": "CAS",
+      "country": "CN",
+      "papers": 27,
+      "cites": 179,
+      "cpp": 6.6,
+      "vla": 11,
+      "wam": 18
+    },
+    {
+      "org": "HKU",
+      "country": "HK",
+      "papers": 25,
+      "cites": 1051,
+      "cpp": 42.0,
+      "vla": 15,
+      "wam": 13
+    },
+    {
+      "org": "Harbin Institute of Technology",
+      "country": "CN",
+      "papers": 25,
+      "cites": 265,
+      "cpp": 10.6,
+      "vla": 20,
+      "wam": 9
+    },
+    {
+      "org": "CUHK",
+      "country": "CN",
+      "papers": 24,
+      "cites": 972,
+      "cpp": 40.5,
+      "vla": 16,
+      "wam": 11
+    },
+    {
+      "org": "NUS",
+      "country": "SG",
+      "papers": 24,
+      "cites": 443,
+      "cpp": 18.5,
+      "vla": 14,
+      "wam": 15
+    },
+    {
+      "org": "USTC",
+      "country": "CN",
+      "papers": 19,
+      "cites": 311,
+      "cpp": 16.4,
+      "vla": 13,
+      "wam": 9
+    },
+    {
+      "org": "University of Chinese Academy of Sciences",
+      "country": "CN",
+      "papers": 15,
+      "cites": 355,
+      "cpp": 23.7,
+      "vla": 11,
+      "wam": 6
+    },
+    {
+      "org": "Shanghai Innovation Institute",
+      "country": "CN",
+      "papers": 15,
+      "cites": 343,
+      "cpp": 22.9,
+      "vla": 11,
+      "wam": 8
+    }
+  ],
+  "geo_jepa_asymmetry": [
+    {
+      "code": "CN",
+      "country": {
+        "en": "China",
+        "zh": "中国大陆"
+      },
+      "creators": 187,
+      "embodied_citers": 288
+    },
+    {
+      "code": "US",
+      "country": {
+        "en": "United States",
+        "zh": "美国"
+      },
+      "creators": 255,
+      "embodied_citers": 100
+    },
+    {
+      "code": "HK",
+      "country": {
+        "en": "Hong Kong",
+        "zh": "中国香港"
+      },
+      "creators": 30,
+      "embodied_citers": 66
+    },
+    {
+      "code": "SG",
+      "country": {
+        "en": "Singapore",
+        "zh": "新加坡"
+      },
+      "creators": 27,
+      "embodied_citers": 39
+    },
+    {
+      "code": "GB",
+      "country": {
+        "en": "United Kingdom",
+        "zh": "英国"
+      },
+      "creators": 66,
+      "embodied_citers": 26
+    },
+    {
+      "code": "CA",
+      "country": {
+        "en": "Canada",
+        "zh": "加拿大"
+      },
+      "creators": 57,
+      "embodied_citers": 7
+    },
+    {
+      "code": "DE",
+      "country": {
+        "en": "Germany",
+        "zh": "德国"
+      },
+      "creators": 54,
+      "embodied_citers": 12
+    },
+    {
+      "code": "FR",
+      "country": {
+        "en": "France",
+        "zh": "法国"
+      },
+      "creators": 45,
+      "embodied_citers": 0
+    },
+    {
+      "code": "KR",
+      "country": {
+        "en": "South Korea",
+        "zh": "韩国"
+      },
+      "creators": 33,
+      "embodied_citers": 21
+    }
+  ],
+  "pi_monthly_citing": {
+    "months": [
+      "24-11",
+      "24-12",
+      "25-01",
+      "25-02",
+      "25-03",
+      "25-04",
+      "25-05",
+      "25-06",
+      "25-07",
+      "25-08",
+      "25-09",
+      "25-10",
+      "25-11",
+      "25-12",
+      "26-01",
+      "26-02",
+      "26-03",
+      "26-04",
+      "26-05",
+      "26-06",
+      "26-07",
+      "26-08",
+      "26-09",
+      "26-10",
+      "26-11",
+      "26-12"
+    ],
+    "exact_counts": [
+      2,
+      2,
+      3,
+      9,
+      15,
+      5,
+      49,
+      60,
+      23,
+      28,
+      59,
+      160,
+      100,
+      101,
+      92,
+      144,
+      225,
+      262,
+      273,
+      566,
+      374,
+      339,
+      926,
+      758,
+      763,
+      528
+    ],
+    "cum_series": [
+      7,
+      9,
+      105,
+      114,
+      129,
+      134,
+      183,
+      243,
+      266,
+      294,
+      353,
+      513,
+      613,
+      714,
+      962,
+      1106,
+      1331,
+      1593,
+      1866,
+      2432,
+      2806,
+      3145,
+      4071,
+      4829,
+      5592,
+      6120
+    ],
+    "dec_projected": 963,
+    "milestones": {
+      "24-11": {
+        "en": "π₀ Release",
+        "zh": "π₀ 发布"
+      },
+      "25-02": {
+        "en": "openpi OSS",
+        "zh": "openpi 开源"
+      },
+      "25-04": {
+        "en": "π₀.₅",
+        "zh": "π₀.₅"
+      },
+      "25-06": {
+        "en": "RTC / KI",
+        "zh": "RTC / KI"
+      },
+      "25-11": {
+        "en": "π*₀.₆ RECAP",
+        "zh": "π*₀.₆ RECAP"
+      },
+      "26-04": {
+        "en": "π₀.₇ / MEM",
+        "zh": "π₀.₇ / MEM"
+      },
+      "26-09": {
+        "en": "926 Peak",
+        "zh": "926篇峰值"
+      },
+      "26-10": {
+        "en": "Pi API Beta",
+        "zh": "Pi API Beta"
+      },
+      "26-12": {
+        "en": "π₁ Action-Native",
+        "zh": "π₁ 动作原生"
+      }
+    }
+  },
+  "pi_quarterly_stack": {
+    "quarters": [
+      "24Q4",
+      "25Q1",
+      "25Q2",
+      "25Q3",
+      "25Q4",
+      "26Q1",
+      "26Q2",
+      "26Q3",
+      "26Q4"
+    ],
+    "series": {
+      "π₀": [
+        3,
+        100,
+        93,
+        91,
+        291,
+        450,
+        818,
+        1186,
+        1404
+      ],
+      "π₀.₅": [
+        1,
+        31,
+        27,
+        34,
+        121,
+        261,
+        516,
+        821,
+        1094
+      ],
+      "FAST": [
+        0,
+        27,
+        23,
+        22,
+        91,
+        116,
+        231,
+        342,
+        359
+      ],
+      "RTC": [
+        0,
+        1,
+        0,
+        5,
+        16,
+        33,
+        66,
+        165,
+        283
+      ],
+      "π*₀.₆": [
+        0,
+        0,
+        1,
+        0,
+        12,
+        61,
+        96,
+        165,
+        160
+      ],
+      "Hi Robot": [
+        0,
+        18,
+        12,
+        15,
+        27,
+        49,
+        66,
+        90,
+        162
+      ]
+    }
+  },
+  "milestones": [
+    {
+      "ym": "2025-04",
+      "label": {
+        "en": "π₀.₅",
+        "zh": "π₀.₅"
+      },
+      "detail": {
+        "en": "Open-world VLA established",
+        "zh": "开放世界 VLA 确立"
+      },
+      "track": "PI"
+    },
+    {
+      "ym": "2025-06",
+      "label": {
+        "en": "V-JEPA 2",
+        "zh": "V-JEPA 2"
+      },
+      "detail": {
+        "en": "Zero-shot 62h planning",
+        "zh": "62h 微调零样本物理规划"
+      },
+      "track": "JEPA"
+    },
+    {
+      "ym": "2025-11",
+      "label": {
+        "en": "LeJEPA / π*₀.₆",
+        "zh": "LeJEPA / π*₀.₆"
+      },
+      "detail": {
+        "en": "SIGReg & RECAP RL",
+        "zh": "SIGReg 防坍缩 & 经验 RL"
+      },
+      "track": "JEPA"
+    },
+    {
+      "ym": "2026-02",
+      "label": {
+        "en": "DreamZero",
+        "zh": "DreamZero"
+      },
+      "detail": {
+        "en": "Video-diffusion WAM wave",
+        "zh": "视频扩散世界动作模型爆火"
+      },
+      "track": "WAM"
+    },
+    {
+      "ym": "2026-03",
+      "label": {
+        "en": "LeWorldModel",
+        "zh": "LeWorldModel"
+      },
+      "detail": {
+        "en": "15M px-to-latent 48x",
+        "zh": "15M 像素潜空间 48× 提速"
+      },
+      "track": "WAM"
+    },
+    {
+      "ym": "2026-07",
+      "label": {
+        "en": "Claude Plays",
+        "zh": "Claude Plays"
+      },
+      "detail": {
+        "en": "Anthropic triggers RUA",
+        "zh": "Anthropic 点燃 Agent 操控探索"
+      },
+      "track": "RUA"
+    },
+    {
+      "ym": "2026-09",
+      "label": {
+        "en": "Isola RUA",
+        "zh": "Isola RUA"
+      },
+      "detail": {
+        "en": "Coding agents as robot I/O",
+        "zh": "编码代理外设化触发 Q4 爆发"
+      },
+      "track": "RUA"
+    },
+    {
+      "ym": "2026-12",
+      "label": {
+        "en": "π₁ Native",
+        "zh": "π₁ 动作原生"
+      },
+      "detail": {
+        "en": "8B MoT 413s horizon",
+        "zh": "8B MoT 413s 视界跃迁"
+      },
+      "track": "PI"
+    }
+  ],
+  "pi_horizon": [
+    {
+      "model": "π₀.₅",
+      "date": "2025-04",
+      "sec": 8,
+      "label": {
+        "en": "8s",
+        "zh": "8 秒"
+      },
+      "note": {
+        "en": "Unseen home generalization",
+        "zh": "开放家庭零样本泛化"
+      }
+    },
+    {
+      "model": "π₀.₇",
+      "date": "2026-04",
+      "sec": 39,
+      "label": {
+        "en": "39s (4.9x)",
+        "zh": "39 秒 (4.9×)"
+      },
+      "note": {
+        "en": "Multimodal prompting + MEM",
+        "zh": "多模态提示 + MEM 记忆"
+      }
+    },
+    {
+      "model": "π₁",
+      "date": "2026-12",
+      "sec": 413,
+      "label": {
+        "en": "413s · 6m53s (51.6x)",
+        "zh": "6分53秒 (51.6×)"
+      },
+      "note": {
+        "en": "8B action-native 4-modality MoT",
+        "zh": "8B 动作原生 MoT 联合预训练"
+      }
+    }
+  ],
+  "capability_latency_frontier": {
+    "points": [
+      {
+        "name": "AMP1",
+        "succ": 85.6,
+        "hz": 0.2,
+        "group": "RUA",
+        "bench": "RoboLab-120",
+        "note": {
+          "en": "Apple AIML agentic policy + memory",
+          "zh": "Apple AIML 代理操控策略 + 记忆库"
+        }
+      },
+      {
+        "name": "GPT-6 Astra (RUA)",
+        "succ": 74.8,
+        "hz": 0.15,
+        "group": "RUA",
+        "bench": "RoboLab-120",
+        "note": {
+          "en": "Frontier LLM planning (multi-second lag)",
+          "zh": "闭源前沿多模态长程规划，需多秒思考"
+        }
+      },
+      {
+        "name": "Claude Fable 5.2",
+        "succ": 64.9,
+        "hz": 0.22,
+        "group": "RUA",
+        "bench": "RoboDojo",
+        "note": {
+          "en": "Strong recovery, low control frequency",
+          "zh": "强推理与自纠错，但高频实时性不足"
+        }
+      },
+      {
+        "name": "Leading VLA Policy",
+        "succ": 49.2,
+        "hz": 30.0,
+        "group": "VLA",
+        "bench": "RoboLab-120",
+        "note": {
+          "en": "30–50Hz reactive servo, weaker reasoning",
+          "zh": "30–50Hz 高频控制但长程推理较弱"
+        }
+      },
+      {
+        "name": "Baseline Policy",
+        "succ": 46.2,
+        "hz": 30.0,
+        "group": "VLA",
+        "bench": "RoboLab-120",
+        "note": {
+          "en": "Standard end-to-end baseline policy",
+          "zh": "标准端到端策略基线"
+        }
+      },
+      {
+        "name": "Video WAM",
+        "succ": 42.9,
+        "hz": 10.0,
+        "group": "WAM",
+        "bench": "RoboLab-120",
+        "note": {
+          "en": "Video rollout overhead still heavy",
+          "zh": "视频生成推演较慢，仍处早期泛化爬坡"
+        }
+      }
+    ],
+    "target_zone": {
+      "label": {
+        "en": "2027 Converged Zone (S2 + JEPA S1.5 + Flow S1)",
+        "zh": "2027 融合目标区 (S2 + JEPA S1.5 + Flow S1)"
+      },
+      "hz_min": 15,
+      "hz_max": 55,
+      "succ_min": 80,
+      "succ_max": 95
+    }
+  },
+  "architecture_matrix": [
+    {
+      "paradigm": {
+        "en": "End-to-End VLA",
+        "zh": "端到端 VLA"
+      },
+      "hz": "20–50 Hz",
+      "foresight": {
+        "en": "Low (reactive; aided by MEM/RL)",
+        "zh": "弱（开环反应为主，需 MEM/RL 补强）"
+      },
+      "models": "π₀, π₀.₅, π₁, OpenVLA, GR00T N1"
+    },
+    {
+      "paradigm": {
+        "en": "Pixel Video WAM",
+        "zh": "像素视频 WAM"
+      },
+      "hz": "2–15 Hz",
+      "foresight": {
+        "en": "High (pixel rollouts, compute heavy)",
+        "zh": "强（可视像素推演，算力消耗大）"
+      },
+      "models": "DreamZero, Cosmos 3, OpenWAM"
+    },
+    {
+      "paradigm": {
+        "en": "JEPA Latent WAM",
+        "zh": "JEPA 潜空间 WAM"
+      },
+      "hz": "20–50 Hz",
+      "foresight": {
+        "en": "Very High (48x faster MPC planning)",
+        "zh": "极强（丢弃像素噪声，规划提速 48×）"
+      },
+      "models": "V-JEPA 2-AC, V-JEPA 2.1, LeWorldModel"
+    },
+    {
+      "paradigm": {
+        "en": "Robot-Use Agent",
+        "zh": "Robot-Use Agent"
+      },
+      "hz": "0.1–5 Hz",
+      "foresight": {
+        "en": "Reactive (tool/error rollback risk)",
+        "zh": "弱（依赖真实报错回退，不可逆风险）"
+      },
+      "models": "OpenRUA, AMP1, PEAR, Fast-RUA"
+    },
+    {
+      "paradigm": {
+        "en": "2027 Hybrid (S2+S1.5+S1)",
+        "zh": "2027 融合体 (S2+S1.5+S1)"
+      },
+      "hz": "1Hz / 50Hz",
+      "foresight": {
+        "en": "Optimal (Agent + JEPA Critic + Flow)",
+        "zh": "最优（语义泛化 × 毫秒级潜空间 Critic）"
+      },
+      "models": "HandoffSelect, CaPtain, AMiND, VLAW"
+    }
+  ]
+}

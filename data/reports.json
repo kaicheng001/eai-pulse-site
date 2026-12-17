@@ -1,0 +1,207 @@
+{
+  "schema_version": "2.1",
+  "reports": [
+    {
+      "id": "pi-impact",
+      "badge": "PI / π",
+      "accent": "#e24d8b",
+      "linked_chart_id": "fig04-horizon",
+      "archive_ref": "01_pi_physical_intelligence/physical_intelligence_impact_report.md",
+      "title": {
+        "en": "Physical Intelligence (π) Bibliometric & Autonomy Horizon Audit",
+        "zh": "Physical Intelligence (π) 引用全景与自主视界报告"
+      },
+      "subtitle": {
+        "en": "13 Core + 9 Co-authored Papers · 11,567 Citations · 6,120 Unique Citers",
+        "zh": "13 篇官方核心 + 9 篇合作 · 11,567 次总被引 · 6,120 独立施引"
+      },
+      "highlights": [
+        { "en": "π₀ 4,583 cites (178.8/mo)", "zh": "π₀ 4,583 引 (178.8/月)" },
+        { "en": "Horizon 8s -> 413s (51.6x)", "zh": "物理视界 8s → 413s (51.6×)" },
+        { "en": "openpi 15k+ GitHub Stars", "zh": "openpi 15k+ Stars" }
+      ],
+      "summary": {
+        "en": "Traces PI's five-stage evolution across 26 months—Flow VLA, FAST tokenization, π₀.₅/KI, RECAP/MEM, and π₁ action-native MoT—plus the shift toward the closed Pi API.",
+        "zh": "穿透审计 PI 如何用 26 个月五阶段演进定义行业技术栈，以及 π₁ 转向动作原生联合预训练与 Pi API 闭源后的产业博弈。"
+      }
+    },
+    {
+      "id": "rua-jepa",
+      "badge": "RUA × JEPA",
+      "accent": "#e5a00d",
+      "linked_chart_id": "fig06-convergence",
+      "archive_ref": "02_rua_and_jepa/robot_use_agent_and_jepa_report.md",
+      "title": {
+        "en": "Robot-Use Agent Census & JEPA Attribution Synthesis",
+        "zh": "Robot-Use Agent 全量统计与 JEPA 归因报告"
+      },
+      "subtitle": {
+        "en": "660 Deduplicated RUA · 3,267 jepa.wiki Works · 86.1% External Share",
+        "zh": "660 篇去重 RUA · 3,267 篇 jepa.wiki · 86.1% 外部引用归因"
+      },
+      "highlights": [
+        { "en": "91.5% RUA Published in 2026", "zh": "RUA 2026 占 91.5% (峰值 166/月)" },
+        { "en": "Tsinghua (60) & SJTU (40) Lead", "zh": "清华 60 / 上交 40 领跑机构" },
+        { "en": "Only 1 Explicit RUA x JEPA", "zh": "RUA×JEPA 显式融合作仅 1 篇" }
+      ],
+      "summary": {
+        "en": "Merges dual awesome-RUA corpora with OpenCitations external venues, quantifying the post-Isola coding-agent surge and the 99.1% unexplored RUA x JEPA bridge.",
+        "zh": "合并双源 RUA 与 OpenCitations 外部期刊数据，量化揭示 9 月宣言后的 RUA 井喷与『RUA 编排 + JEPA 物理预演』蓝海。"
+      }
+    },
+    {
+      "id": "jepa-landscape",
+      "badge": "JEPA",
+      "accent": "#00a888",
+      "linked_chart_id": "fig07-who-cites",
+      "archive_ref": "03_jepa_landscape/jepa_landscape_report.md",
+      "title": {
+        "en": "Six-Source JEPA Landscape & Disambiguation Audit",
+        "zh": "JEPA 学术版图六源交叉审计报告"
+      },
+      "subtitle": {
+        "en": "786 Clean arXiv · 12,138 OA Cites · 1,546 OC Edges · 862 OpenReview",
+        "zh": "786 篇洁净 arXiv · 12,138 OA 被引 · 1,546 OC 边 · 862 OpenReview"
+      },
+      "highlights": [
+        { "en": "131 False Positives Scrubbed", "zh": "剔除 131 篇非 AI 缩写噪声" },
+        { "en": "h=36 / g=103 · Gini 0.903", "zh": "h=36 / g=103 · 基尼 0.903" },
+        { "en": "2026 Corpus Surge +843.7% YoY", "zh": "2026 产出暴增 +843.7%" }
+      ],
+      "summary": {
+        "en": "Triangulates arXiv, OpenAlex, OpenCitations, OpenReview, Semantic Scholar, and HF Papers to trace JEPA from I-JEPA and LeJEPA to V-JEPA 2.1 and LeWorldModel.",
+        "zh": "六源三角核验与严格缩写消歧，构建从 LeCun 2022 蓝图到 LeJEPA / V-JEPA 2.1 / LeWorldModel 的完整引用谱系。"
+      }
+    },
+    {
+      "id": "eai-four-paradigms",
+      "badge": "4-Paradigms",
+      "accent": "#338ced",
+      "linked_chart_id": "fig01-growth",
+      "archive_ref": "04_eai_four_paradigms/Embodied_AI_VLA_WAM_RUA_JEPA_Report.md",
+      "title": {
+        "en": "Four-Paradigm Embodied AI Census & Penetration Report",
+        "zh": "具身智能四大范式全景统计与渗透率报告"
+      },
+      "subtitle": {
+        "en": "5,025 Cleaned Papers · VLA vs WAM vs JEPA vs RUA Head-to-Head",
+        "zh": "5,025 篇清洗总库 · VLA · WAM · RUA · JEPA 同台计量对比"
+      },
+      "highlights": [
+        { "en": "WAM +14,600% YoY Inflection", "zh": "WAM 2026 暴增 +14,600%" },
+        { "en": "36.4% JEPA Penetration in WAM", "zh": "JEPA 渗透 WAM 达 36.4%" },
+        { "en": "+79.3% Mean / +96.8% FWCI", "zh": "2026 同届均值 +79.3% / FWCI +96.8%" }
+      ],
+      "summary": {
+        "en": "Unified-schema cross-paradigm census tracking VLA share compression (87.9% -> 45.1%), WAM JEPA penetration, controlled cohort citation lift, and institutional dynamics.",
+        "zh": "统一口径下首次对 VLA、WAM、RUA、JEPA 实施全库同台对比，实证检验份额迁移、JEPA 渗透斜率与同届溢价。"
+      }
+    }
+  ],
+  "charts": [
+    {
+      "id": "fig01-growth",
+      "src": "assets/charts/fig01_paradigm_growth.png",
+      "tag": "4-Paradigms",
+      "title": {
+        "en": "Fig 1. Four-Paradigm Regime Shift: 100% Share Compression & Monthly Log Surge",
+        "zh": "图 1 · 四大范式结构拐点：100% 份额重构与月度对数爆发（含 12 月折算）"
+      },
+      "caption": {
+        "en": "VLA incremental share halves from 87.9% (25Q4) to 45.1% (26Q4) as WAM (20.0%) and RUA (20.7%) surge past key 2026 milestones.",
+        "zh": "2025-Q4 到 2026-Q4，WAM（20.0%）与 RUA（20.7%）合力将 VLA 新增份额从 87.9% 压缩至 45.1%。"
+      }
+    },
+    {
+      "id": "fig02-penetration",
+      "src": "assets/charts/fig02_jepa_penetration.png",
+      "tag": "JEPA",
+      "title": {
+        "en": "Fig 2. JEPA Cross-Paradigm Penetration Slopes & 2026 Cohort A/B Lift",
+        "zh": "图 2 · JEPA 跨范式半年渗透率斜率与 2026 同届 A/B 引文对照"
+      },
+      "caption": {
+        "en": "WAM reaches 36.4% JEPA citation penetration (34.2% external); VLA climbs 18x from 0.65% to 11.79%, with higher mean/FWCI and identical 2.0 medians.",
+        "zh": "WAM 渗透率达 36.4%（外部 34.2%），VLA 从 0.65% 爬坡至 11.79%；2026 同届含 JEPA 组均值高 +79.3%，但中位同为 2.0。"
+      }
+    },
+    {
+      "id": "fig03-velocity",
+      "src": "assets/charts/fig03_pi_benchmark_velocity.png",
+      "tag": "Momentum",
+      "title": {
+        "en": "Fig 3. Citation Re-Acceleration (2023–2026) & Age-Normalized 2026 Rockets",
+        "zh": "图 3 · 跨年引文二次加速 (2023–2026) 与 2026 同届火箭榜"
+      },
+      "caption": {
+        "en": "I-JEPA re-accelerates 4.3x in Year 4 (34.2 -> 146.9/mo); V-JEPA 2 hits 135.5/mo while DreamZero (108.6/mo) and Fast-WAM lead 2026 newcomers.",
+        "zh": "I-JEPA 第四年月均流速反跳 4.3× 至 146.9/月；DreamZero (108.6/月) 与 Fast-WAM 领跑 2026 新届。"
+      }
+    },
+    {
+      "id": "fig04-horizon",
+      "src": "assets/charts/fig04_pi_autonomy_horizon.png",
+      "tag": "PI",
+      "title": {
+        "en": "Fig 4. Physical Intelligence Compounding Monthly Citers & 51.6x Horizon Leap",
+        "zh": "图 4 · Physical Intelligence 月度独立施引爆发与 51.6× 物理自主视界跃迁"
+      },
+      "caption": {
+        "en": "Unique citing works jump from 2/mo to 926/mo (~963 projected Dec, 6,120 total) while 50%-progress autonomy expands 51.6x from 8s (π₀.₅) to 413s (π₁).",
+        "zh": "26 个月独立施引从 2 篇飙至 926 篇峰值（累计 6,120）；物理任务自主视界由 π₀.₅ (8s) 跃迁至 π₁ (413s)。"
+      }
+    },
+    {
+      "id": "fig05-rua",
+      "src": "assets/charts/fig05_rua_landscape.png",
+      "tag": "RUA",
+      "title": {
+        "en": "Fig 5. RUA Institutional Quadrant (Volume vs Impact) & Paradigm Maturity Spectrum",
+        "zh": "图 5 · RUA 机构效率四象限（产出×单引）与四大范式成熟度光谱"
+      },
+      "caption": {
+        "en": "NVIDIA (173.5/paper), Stanford (139), and CMU (125) lead per-paper impact while Tsinghua (60) leads volume; Top-10 concentration falls 97.3% -> 27.5% with maturity.",
+        "zh": "NVIDIA (173.5/篇) 与 Stanford 领先单篇影响力，清华 (60 篇) 领跑产出；Top-10 集中度随范式成熟从 97.3% 降至 27.5%。"
+      }
+    },
+    {
+      "id": "fig06-convergence",
+      "src": "assets/charts/fig06_rua_jepa_convergence.png",
+      "tag": "RUA × JEPA",
+      "title": {
+        "en": "Fig 6. Compute-Latency Frontier & The 99.1% RUA × JEPA Convergence Gap",
+        "zh": "图 6 · 算力-延迟前沿张力图与 99.1% RUA × JEPA 跨界融合断层"
+      },
+      "caption": {
+        "en": "Slow agentic models (AMP1 85.6% @ 0.2Hz) outscore VLAs (49.2% @ 30Hz); only 1 of 660 RUA papers bridges into JEPA latent physics prediction.",
+        "zh": "慢思考代理 AMP1 (85.6% @ 0.2Hz) 准确率显著高于 VLA (49.2% @ 30Hz)，而 660 篇 RUA 仅 1 篇接入 JEPA 物理预演。"
+      }
+    },
+    {
+      "id": "fig07-who-cites",
+      "src": "assets/charts/fig07_who_cites_jepa.png",
+      "tag": "JEPA",
+      "title": {
+        "en": "Fig 7. JEPA Identity Flip (Robotics +33.4pp) & Creator-vs-Adopter Scissor Gap",
+        "zh": "图 7 · JEPA 研究重心迁移（具身 +33.4pp）与美欧原创 vs 亚洲落地剪刀差"
+      },
+      "caption": {
+        "en": "Robotics (+33.4pp) & World Models (+29.8pp) overtake ImageNet (-21.5pp); US leads creation (255 vs 100) while CN+HK+SG lead embodied adoption (393).",
+        "zh": "具身 (+33.4pp) 与世界模型 (+29.8pp) 取代 ImageNet (-21.5pp)；美国原创第一 (255)，中港新具身采纳占优 (393)。"
+      }
+    },
+    {
+      "id": "fig08-matrix",
+      "src": "assets/charts/fig08_jepa_diffusion_matrix.png",
+      "tag": "JEPA",
+      "title": {
+        "en": "Fig 8. Core JEPA Cross-Paradigm Diffusion Heatmap & Subdomain Growth",
+        "zh": "图 8 · 核心 JEPA 论文跨范式扩散热力矩阵与 7 大子领域半年增长"
+      },
+      "caption": {
+        "en": "V-JEPA 2 anchors 254 embodied citations and VLA-JEPA hits a 5.0x outward ratio; embodied JEPA expands from 1 (2024) to 179 (2026-H2).",
+        "zh": "V-JEPA 2 贡献 254 篇具身引用、VLA-JEPA 外向比达 5.0×；JEPA 具身子领域由 2024 年 1 篇增至 2026-H2 的 179 篇。"
+      }
+    }
+  ]
+}

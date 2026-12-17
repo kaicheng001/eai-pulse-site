@@ -1,0 +1,19 @@
+{
+  "schema_version": "2.1",
+  "default_lang": "en",
+  "last_updated": "2026-12-17 16:42",
+  "snapshot_date": "2026-12-17",
+  "total_papers": 5025,
+  "total_theses": 6,
+  "total_insights": 8,
+  "total_reports": 4,
+  "total_charts": 8,
+  "paradigm_counts": {
+    "all": 5025,
+    "VLA": 3145,
+    "WAM": 747,
+    "JEPA": 835,
+    "RUA": 694,
+    "PI": 13
+  }
+}

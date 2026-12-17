@@ -1,0 +1,258 @@
+{
+  "schema_version": "2.1",
+  "updated_at": "2026-12-17",
+  "tags": [
+    { "id": "all", "en": "All", "zh": "全部" },
+    { "id": "paradigm", "en": "Paradigm Shift", "zh": "范式之争" },
+    { "id": "compute", "en": "Compute & Bitter Lesson", "zh": "算力与苦涩教训" },
+    { "id": "benchmarks", "en": "Benchmarks & Eval", "zh": "基准与评测" },
+    { "id": "ecosystem", "en": "Open Ecosystem", "zh": "开源生态" },
+    { "id": "outlook", "en": "2027–2028 Outlook", "zh": "2027–2028 预测" }
+  ],
+  "insights": [
+    {
+      "id": "nvidia-iclr-2027-state",
+      "tag_id": "paradigm",
+      "source": "NVIDIA Seattle Robotics Lab · Moritz Reuss",
+      "date": "2026-12",
+      "title": {
+        "en": "State of Robot VLA/WAM at ICLR 2027: World Action Models Surging 10x",
+        "zh": "ICLR 2027 具身模型大盘点：WAM 从 5 篇到 260 篇接棒成主角"
+      },
+      "verdict": { "en": "WAM is the new VLA", "zh": "WAM is the new VLA" },
+      "url": "https://research.nvidia.com/labs/srl/projects/vla-iclr-2027",
+      "metrics": [
+        { "en": "ICLR Subs 164 -> 1,162 (2.72%)", "zh": "ICLR 投稿 164 → 1,162 (2.72%)" },
+        { "en": "WAM arXiv 5 -> 260+", "zh": "WAM arXiv 5 → 260+" },
+        { "en": "10x World-Model VLA Growth", "zh": "含世界模型 VLA 增速 10×" }
+      ],
+      "bullets": [
+        {
+          "en": "ICLR robotics VLA/WAM submissions surged 7x YoY to 1,162 papers (2.72% of all ICLR); video/world-model robot policies grew 10x.",
+          "zh": "ICLR 机器人 VLA/WAM 投稿量一年激增 7 倍至 1,162 篇（占总投稿 2.72%）；含视频预测/世界模型的机器人策略论文增长达 10×。"
+        },
+        {
+          "en": "Our full OpenAlex census confirms the inflection: WAM output jumped +14,600% YoY (5 -> 735 papers), with 36.4% citing JEPA directly.",
+          "zh": "对比 OpenAlex 全库实测同样印证这一拐点：WAM 2026 年 YoY 增速高达 +14,600%（5 → 735 篇），且 36.4% 的 WAM 论文直接引用了 JEPA。"
+        },
+        {
+          "en": "Discrete diffusion VLAs cooled off while 'VLM/video backbone + lightweight action expert + RL post-training' became the standard recipe.",
+          "zh": "离散扩散 VLA（Discrete Diffusion）热度不及预期，而『VLM/视频底座 + 轻量动作专家 + RL 后训练』成为 2026 年主流收敛配方。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-bitter-lesson-gap",
+      "tag_id": "compute",
+      "source": "NVIDIA SRL · Four Ways & Bitter Lesson",
+      "date": "2026-12",
+      "title": {
+        "en": "Why Unconstrained Agents Currently Beat VLAs: Compute Gap or Bitter Lesson?",
+        "zh": "为何纯 VLA/WAM 暂落后于无约束 Agent？苦涩教训还是 1,000× 算力鸿沟？"
+      },
+      "verdict": { "en": "100x–1,000x Compute Gap", "zh": "100×–1,000× 算力鸿沟" },
+      "url": "https://research.nvidia.com/labs/srl/projects/vla-iclr-2027",
+      "metrics": [
+        { "en": "Astra 74.8% vs Policy 46.2% (RoboLab)", "zh": "Astra 74.8% vs Policy 46.2% (RoboLab)" },
+        { "en": "AMP1 85.6% Zero-Shot", "zh": "AMP1 85.6% 零样本" },
+        { "en": "Fable 5.2 64.9% (RoboDojo)", "zh": "Fable 5.2 64.9% (RoboDojo)" }
+      ],
+      "bullets": [
+        {
+          "en": "In H2 2026, Astra, Claude Fable 5.2, and AMP1 beat every dedicated VLA/WAM zero-shot on RoboLab-120 and RoboDojo—at multi-second thinking cost.",
+          "zh": "2026 下半年 Astra、Claude Fable 5.2 与 AMP1 凭借通用多模态推理在 RoboLab-120 与 RoboDojo 上零样本击败所有专有 VLA/WAM（不计多秒思考耗时）。"
+        },
+        {
+          "en": "Moritz Reuss attributes this gap to a 100x–1,000x pre-training & test-time compute chasm rather than a rejection of end-to-end learning.",
+          "zh": "Moritz Reuss 指出这并非否定端到端学习，而是闭源前沿大模型与开源 VLA 之间存在 100× 到 1,000× 预训练与推理算力代差。"
+        },
+        {
+          "en": "A two-system split is emerging: agentic LLMs (GR00T 2 / pi0.7) handle planning and memory while high-rate WAM/VLAs execute servo actions.",
+          "zh": "行业正形成 System 2 + System 1 分工：用 Agentic LLM（GR00T 2 / π0.7）做长程推理与记忆，用高频 WAM/VLA 执行毫秒级伺服动作。"
+        }
+      ]
+    },
+    {
+      "id": "isola-rua-manifesto",
+      "tag_id": "paradigm",
+      "source": "MIT CSAIL · Phillip Isola & Anthropic Robotics",
+      "date": "2026-09-07",
+      "title": {
+        "en": "Robot-Use Agents Manifesto: Treating Robots as Unix Peripherals for Coding Agents",
+        "zh": "Robot-Use Agents 宣言：当编码智能体把机器人当作计算机外设"
+      },
+      "verdict": { "en": "11x Surge (Sep–Nov)", "zh": "9–11月 RUA 暴涨 11×" },
+      "url": "https://web.mit.edu/phillipi/www/writing/robot-use-agents.html",
+      "metrics": [
+        { "en": "15/mo (Aug) -> 166/mo (Nov)", "zh": "2026-08 15篇 → 2026-11 166篇" },
+        { "en": "91.5% Published in 2026", "zh": "660 篇去重 91.5% 产于 2026" },
+        { "en": "308 Open-Source Repos", "zh": "308 个开源仓库" }
+      ],
+      "bullets": [
+        {
+          "en": "Following Anthropic's July 'Claude Plays Robotics', Phillip Isola formalized Robot-Use Agents on Sept 7, triggering an 11x monthly surge.",
+          "zh": "继 7 月 Anthropic《Claude plays robotics》后，Phillip Isola 于 9 月 7 日正式定义 Robot-Use Agents，触发 9 至 11 月 11 倍爆发潮。"
+        },
+        {
+          "en": "OpenRUA (2610.02459) showed zero custom wrappers are needed: exposing ROS 2 shells turns sensing into file I/O and control into coding.",
+          "zh": "OpenRUA（2610.02459）证明无需复杂专用封装，直接把 ROS 2 终端暴露给编码代理，感知即文件 I/O、操作即代码编写。"
+        },
+        {
+          "en": "Late-2026 follow-ups tackle latency & safety: PEAR (27B sim RL), Fast-RUA (788 stars real-time), SpecRUA (speculative rollback), RUAcc-3D.",
+          "zh": "11–12 月前沿迅速攻克延迟与安全短板：PEAR（仿真 RL 27B）、Fast-RUA（788★ 本地实时化）、SpecRUA 与 RUAcc-3D。"
+        }
+      ]
+    },
+    {
+      "id": "pi-action-native-horizon",
+      "tag_id": "compute",
+      "source": "Physical Intelligence (π) · π₁ & Physical Intelligence Layer",
+      "date": "2026-12-16",
+      "title": {
+        "en": "Past Bolted-on VLMs: π₁ Action-Native Pretraining Stretches Horizon 51.6x (8s -> 413s)",
+        "zh": "告别外挂 VLM：π₁ 动作原生预训练将物理自主视界推进 51.6 倍"
+      },
+      "verdict": { "en": "8s -> 39s -> 413s (6m53s)", "zh": "8s → 39s → 413s (6分53秒)" },
+      "url": "https://pi.website/pi1",
+      "metrics": [
+        { "en": "11,567 Cites / 6,120 Citers", "zh": "11,567 累计被引 / 6,120 独立施引" },
+        { "en": "openpi 15,006 Stars", "zh": "openpi 15,006★" },
+        { "en": "46.2% China Academic Cites", "zh": "中国学者独立施引占 46.2%" }
+      ],
+      "bullets": [
+        {
+          "en": "Over 26 months (13 Tier-1 + 9 partner papers), openpi established a standard stack with 1.86 within-stack co-citations per paper.",
+          "zh": "PI 用 26 个月（13 篇官方核心 + 9 篇合作）凭借 openpi 确立行业标准，栈内共引密度达 1.86 篇/文，中国贡献了 46.2% 施引。"
+        },
+        {
+          "en": "π₁ (Dec 16, 2026) drops 'off-the-shelf VLM + action head' patches for an 8B 4-modality Mixture-of-Transformers reaching 413s autonomy.",
+          "zh": "π₁（2026-12-16）放弃“现成 VLM + 外挂动作头”路线，采用 8B 动作原生 MoT 四模态联合预训练，视界跃至 6 分 53 秒。"
+        },
+        {
+          "en": "Commercial shift: keeping π₁ proprietary behind Pi API accelerates academic migration toward GR00T, LeRobot, SmolVLA, and open WAMs.",
+          "zh": "策略转向：π₁ 转为闭源 Pi API 后，学术界正加速向 GR00T、LeRobot、SmolVLA 与开源 WAM 替代基座迁移。"
+        }
+      ]
+    },
+    {
+      "id": "jepa-non-generative-premium",
+      "tag_id": "ecosystem",
+      "source": "Meta FAIR · AMI Labs · Cross-Corpus Audit",
+      "date": "2026-12-17",
+      "title": {
+        "en": "JEPA Latent World Models: 36.4% WAM Penetration & +79.3% Mean / +96.8% FWCI Lift",
+        "zh": "JEPA 非生成式潜空间世界模型：36.4% WAM 渗透率与 +79.3% 均值 / +96.8% FWCI 溢价"
+      },
+      "verdict": { "en": "86.1% External Adoption", "zh": "86.1% 体系外采纳" },
+      "url": "https://jepa.wiki/",
+      "metrics": [
+        { "en": "V-JEPA 2 93.1 Cites/mo", "zh": "V-JEPA 2 月均 93.1 引" },
+        { "en": "36.4% WAM Penetration", "zh": "WAM 渗透率 36.4%" },
+        { "en": "713 arXiv 2026 Hits (+863%)", "zh": "2026 arXiv 713 篇 (+863%)" }
+      ],
+      "bullets": [
+        {
+          "en": "Refutes the 'echo-chamber' critique: 86.1% of jepa.wiki citations come outside Meta/NYU, and RL in Robotics is #1 for I-JEPA (17.9%).",
+          "zh": "实证破除“内部自嗨”质疑：jepa.wiki 中 86.1% 入边来自 Meta/NYU 体系外；I-JEPA 第一大施引学科已是机器人 RL（17.9%）。"
+        },
+        {
+          "en": "In 2026 WAM cohorts, papers citing JEPA average 16.03 vs 8.94 cites (+79.3%, FWCI +96.8%; identical 2.0 medians show frontier head pull).",
+          "zh": "截至 2026-12-17 对照显示，引用 JEPA 的 WAM 篇均被引 16.03 vs 8.94（+79.3%，FWCI +96.8%，中位同 2.0 反映头部聚集）。"
+        },
+        {
+          "en": "LeWorldModel cuts planning time 48x with 15M params, while Yann LeCun's AMI Labs (USD 1B+ seed scale) backs commercial JEPA world models.",
+          "zh": "LeWorldModel 仅 15M 参数即实现 48× 规划提速；Yann LeCun 创立 AMI Labs 并推动 V-JEPA 2.1（抓取 +20%）与 LeJEPA 落地。"
+        }
+      ]
+    },
+    {
+      "id": "benchmarks-saturation-2026",
+      "tag_id": "benchmarks",
+      "source": "NVIDIA SRL & Awesome-RUA Benchmark Audit",
+      "date": "2026-12",
+      "title": {
+        "en": "Benchmark Inflection: LIBERO Saturates as RoboDojo & RoboLab-120 Become Gold Standards",
+        "zh": "基准迭代警报：LIBERO 趋于饱和，RoboDojo 与 RoboLab-120 成新黄金标准"
+      },
+      "verdict": { "en": "LIBERO Saturated -> RoboDojo", "zh": "LIBERO 饱和 → RoboDojo" },
+      "url": "https://research.nvidia.com/labs/srl/projects/vla-iclr-2027",
+      "metrics": [
+        { "en": "RoboDojo 274 Cites (42 Sim + 18 Real)", "zh": "RoboDojo 274 引 (42仿真+18真机)" },
+        { "en": "CaP-X 305 Cites", "zh": "CaP-X 305 引" },
+        { "en": "SIMPLER / CurrentDojo Rise", "zh": "SIMPLER / CurrentDojo 崛起" }
+      ],
+      "bullets": [
+        {
+          "en": "ICLR 2027 audits confirm LIBERO success rates have saturated into a narrow ceiling, losing discriminative power for real generalization.",
+          "zh": "ICLR 2027 统计显示经典 LIBERO 成功率普遍逼近饱和区间，仅凭 LIBERO 刷榜已难以区分真实世界长程泛化能力。"
+        },
+        {
+          "en": "Late-2026 evaluations shifted to RoboDojo (2607.04434), RoboLab-120, CurrentDojo (humanoids/dexterous hands), and PolaRiS Real-to-Sim.",
+          "zh": "2026 下半年新基准迅速接管话语权：RoboDojo（五维 42 仿真+18 真机）、RoboLab-120、CurrentDojo 与 PolaRiS 成为新标尺。"
+        }
+      ]
+    },
+    {
+      "id": "rua-jepa-disconnect-2027",
+      "tag_id": "outlook",
+      "source": "Cross-Corpus Synthesis (660 RUA x 3,267 JEPA)",
+      "date": "2026-12-17",
+      "title": {
+        "en": "Biggest Whitespace: Only 1 of 660 RUA Papers Integrates JEPA—2027 Brings Physics Sandboxes",
+        "zh": "最大跨界机会：660 篇 RUA 仅 1 篇显式接入 JEPA，2027 年将合流“物理预演沙盒”"
+      },
+      "verdict": { "en": "99.1% Unexplored Gap", "zh": "99.1% 未探空白" },
+      "url": "#asymmetry",
+      "metrics": [
+        { "en": "6 / 660 Overlap (0.9%)", "zh": "RUA×JEPA 重合仅 6/660 (0.9%)" },
+        { "en": "1 Explicit Bridge (HandoffSelect)", "zh": "显式 JEPA 仅 HandoffSelect 1 篇" },
+        { "en": "Irreversible Risk Bottleneck", "zh": "痛点 = 物理不可逆与仿真慢" }
+      ],
+      "bullets": [
+        {
+          "en": "Only 28 of 660 RUA papers (4.2%) mention world models, just 6 overlap jepa.wiki, and only HandoffSelect uses JEPA rollout selection.",
+          "zh": "全量 660 篇 RUA 中仅 28 篇（4.2%）提及世界模型，与 jepa.wiki 仅重合 6 篇，仅 HandoffSelect 显式引入 JEPA 预览。"
+        },
+        {
+          "en": "RUA's fatal bottlenecks are irreversible physical errors (SpecRUA) and slow simulators (RehearseBot)—JEPA's 48x fast latent rollout solves both.",
+          "zh": "RUA 最致命瓶颈恰恰是『物理不可逆（SpecRUA）』与『重型仿真慢（RehearseBot）』，而 JEPA 的强项正是毫秒级潜空间 Critic。"
+        },
+        {
+          "en": "2027 target stack: RUA (S2 coding & planning) + V-JEPA 2.1 / LeWorldModel (S1.5 imagine-before-act) + 50Hz Flow Policy (S1 servo).",
+          "zh": "2027 主流合流范式：上层 RUA 编排 + 中层 V-JEPA 2.1 / LeWorldModel 物理预演 + 底层 50Hz Flow Policy 执行。"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-iclr-2028-predictions",
+      "tag_id": "outlook",
+      "source": "Moritz Reuss (NVIDIA SRL) · Predictions for ICLR 2028",
+      "date": "2026-12",
+      "title": {
+        "en": "Three Bold Bets for 2027–2028: 500B+ Open Action MoE & Passing 90% Success Thresholds",
+        "zh": "面向 2027–2028 的三大硬核预测：500B+ 开源动作 MoE 与 90% 成功率阈值"
+      },
+      "verdict": { "en": "ICLR 2028 Roadmap", "zh": "ICLR 2028 路线图" },
+      "url": "https://research.nvidia.com/labs/srl/projects/vla-iclr-2027",
+      "metrics": [
+        { "en": ">=500B Open MoE @ 10Hz", "zh": "≥500B 开源 MoE @ 10Hz" },
+        { "en": "RoboDojo/RoboLab > 90%", "zh": "RoboDojo/RoboLab 破 90%" },
+        { "en": "Video WAM Matches LLM Agents", "zh": "视频 WAM 追平闭源 LLM" }
+      ],
+      "bullets": [
+        {
+          "en": "At least one lab will release an open-weight >=500B sparse action-capable MoE generalist running action chunking at >=10Hz on one 8-GPU node.",
+          "zh": "至少一家实验室将发布总参数超 500B（稀疏 MoE）且具备原生动作预测能力的开源大模型，可在单台 8-GPU 节点以 ≥10Hz 运行。"
+        },
+        {
+          "en": "By Oct 2027, both RoboDojo-Sim and RoboLab-120 will surpass 90% success without proprietary LLMs or unbounded test-time thinking.",
+          "zh": "到 2027 年 10 月，RoboDojo-Sim 与 RoboLab-120 将在不依赖闭源大模型与无上限思考的条件下双双突破 90%。"
+        },
+        {
+          "en": "Open internet-video WAMs / JEPA-WAMs will match 2026 closed-source frontier LLM agents (>75% zero-shot) on RoboLab-120.",
+          "zh": "基于大规模互联网视频训练的开源世界动作模型（WAM / JEPA-WAM）将在 RoboLab-120 上以零样本追平 2026 闭源 LLM Agent（75%+）。"
+        }
+      ]
+    }
+  ]
+}
